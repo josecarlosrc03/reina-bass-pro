@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finalizar compra | Reina Bass Pro</title>
+  <meta name="description" content="Revisa tu pedido de Reina Bass Pro, elige el envío y paga con tarjeta, Bizum o transferencia.">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- Iconos SVG reutilizables -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.1 8.6 22 9.3 16.8 14 18.2 21 12 17.5 5.8 21 7.2 14 2 9.3 8.9 8.6"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 24"><path d="M2 12c3-5 8-7 13-5l3 2 4-3v12l-4-3-3 2c-5 2-10 0-13-5z"/><circle cx="15" cy="11" r="1"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+
+<!-- ===== Barra superior ===== -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <ul class="topbar__list">
+      <li class="topbar__item"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg> Envío gratis a partir de 60&nbsp;€</li>
+      <li class="topbar__item"><svg class="icon" aria-hidden="true"><use href="#i-return"/></svg> 30 días para devoluciones</li>
+    </ul>
+    <ul class="topbar__list">
+      <li><a class="topbar__link" href="index.html#contacto">Contacto</a></li>
+      <li><a class="topbar__link" href="index.html#consejos">Consejos de pesca</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== Cabecera ===== -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html" aria-label="Reina Bass Pro, ir al inicio">
+      <span class="logo__mark"><svg class="icon" aria-hidden="true"><use href="#i-fish"/></svg></span>
+      <span class="logo__text">REINA BASS PRO</span>
+    </a>
+    <form class="search" role="search" action="categoria.html" method="get">
+      <label class="sr-only" for="q">Buscar productos</label>
+      <input class="search__input" id="q" name="q" type="search" placeholder="Busca cañas, carretes, señuelos…" autocomplete="off">
+      <button class="search__btn" type="submit" aria-label="Buscar"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="header__actions">
+      <a class="icon-btn" href="pago.html" aria-label="Carrito de la compra"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg><span class="icon-btn__badge" data-cart-count hidden>0</span></a>
+      <a class="icon-btn" href="login.html" aria-label="Mi cuenta"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Navegación secundaria: navbar de Bootstrap con menús desplegables ===== -->
+<nav class="navbar navbar-expand-md subnav" aria-label="Secciones de la tienda">
+  <div class="container subnav__inner">
+    <button class="navbar-toggler subnav__toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-secciones" aria-controls="menu-secciones" aria-expanded="false" aria-label="Abrir el menú de secciones">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span> Menú
+    </button>
+    <div class="collapse navbar-collapse" id="menu-secciones">
+      <ul class="navbar-nav subnav__list">
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link subnav__link--offer" type="button" data-bs-toggle="dropdown" aria-expanded="false">OFERTAS</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?oferta=1">Todas las ofertas</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=zoom-pro-pack6">Cangrejo Zoom Pro · -15&nbsp;%</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><span class="dropdown-item-text small">Código <strong>BIENVENIDO10</strong>: -10&nbsp;% en tu primer pedido</span></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">MARCAS</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?marca=Abu%20Garcia">Abu Garcia</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Major">Major</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Sikkario">Sikkario</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Zoom">Zoom</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">NOVEDADES</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="novedades.html">Todas las novedades</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="novedad.html?id=abu-elite-80h">Caña Abu García Elite 80 H</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=major-pro-3000">Carrete Major Pro 3000</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=pack-iniciacion">Pack iniciación Black Bass</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">MATERIAL</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?tipo=cana">Cañas</a></li>
+            <li><a class="dropdown-item" href="categoria.html?tipo=carrete">Carretes</a></li>
+            <li><a class="dropdown-item" href="categoria.html?tipo=senuelo">Señuelos</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link subnav__link" href="index.html#contacto">CONTACTO</a></li>
+      </ul>
+      <p class="subnav__hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</p>
+    </div>
+  </div>
+</nav>
+
+<main class="page checkout" id="contenido">
+  <div class="container">
+    <nav aria-label="Migas de pan">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a class="breadcrumb__link" href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Finalizar compra</li>
+      </ol>
+    </nav>
+    <header class="page__header">
+      <h1 class="page__title">Finalizar compra</h1>
+      <p class="page__lead">Revisa tu pedido, dinos dónde te lo enviamos y elige cómo pagar. Envío estándar gratis a partir de 60&nbsp;€.</p>
+    </header>
+
+    <noscript>
+      <div class="alert alert-warning" role="alert">El carrito y el pago necesitan JavaScript.</div>
+    </noscript>
+
+    <!-- Carrito vacío (lo muestra js/pago.js) -->
+    <div class="alert alert-info d-none d-flex flex-wrap align-items-center gap-3" id="carrito-vacio" role="status">
+      <svg class="icon fs-4" aria-hidden="true"><use href="#i-cart"/></svg>
+      <p class="mb-0 flex-grow-1"><strong>Tu carrito está vacío.</strong> Añade algún producto para poder finalizar la compra.</p>
+      <a class="btn btn-dark btn-sm" href="novedades.html">Ver novedades</a>
+      <a class="btn btn-white btn-sm" href="categoria.html">Ver catálogo</a>
+    </div>
+
+    <div class="row g-4 g-lg-5" id="checkout">
+
+      <!-- ===== Resumen del pedido (a la derecha en pantallas anchas, arriba en móvil) ===== -->
+      <aside class="col-lg-5 order-lg-2" aria-labelledby="resumen-titulo">
+        <div class="checkout-resumen">
+          <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+              <h2 class="fs-5 fw-bold mb-0" id="resumen-titulo">Tu pedido</h2>
+              <span class="badge bg-success"><span id="resumen-unidades">0</span> uds.</span>
+            </div>
+
+            <ul class="list-group list-group-flush" id="resumen-lista"></ul>
+
+            <div class="card-body border-top p-4">
+              <label class="form-label" for="codigo">Código promocional</label>
+              <div class="input-group has-validation">
+                <input class="form-control" id="codigo" type="text" placeholder="BIENVENIDO10" autocomplete="off" spellcheck="false" aria-describedby="codigo-ok codigo-error">
+                <button class="btn btn-dark" type="button" id="codigo-aplicar">Aplicar</button>
+                <div class="valid-feedback" id="codigo-ok">Código aplicado.</div>
+                <div class="invalid-feedback" id="codigo-error">Ese código no existe o ha caducado.</div>
+              </div>
+
+              <div class="mt-4">
+                <div class="d-flex justify-content-between mb-2"><span>Subtotal</span><span id="resumen-subtotal"></span></div>
+                <div class="d-flex justify-content-between mb-2 text-success fw-semibold d-none" id="resumen-descuento-fila"><span>Descuento</span><span id="resumen-descuento"></span></div>
+                <div class="d-flex justify-content-between mb-2"><span>Envío</span><span id="resumen-envio"></span></div>
+                <div class="d-flex justify-content-between align-items-baseline fs-5 fw-bold pt-3 mt-3 border-top">
+                  <span>Total <small class="price__tax">IVA incluido</small></span>
+                  <span id="resumen-total" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <p class="small fw-semibold mb-1" id="envio-gratis-texto"></p>
+                <div class="progress" id="envio-gratis-progreso" role="progressbar" aria-label="Progreso hacia el envío gratis" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                  <div class="progress-bar" id="envio-gratis-barra" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ===== Formulario de compra en 4 pasos ===== -->
+      <div class="col-lg-7 order-lg-1">
+        <form class="needs-validation" id="form-pago" novalidate>
+
+          <!-- 1. Contacto -->
+          <section class="card mb-4" aria-labelledby="paso-contacto">
+            <div class="card-header"><h2 class="fs-6 fw-bold mb-0" id="paso-contacto">1. Datos de contacto</h2></div>
+            <div class="card-body p-4">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Correo electrónico</label>
+                  <input class="form-control" type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+                  <div class="invalid-feedback">Escribe un correo válido.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="telefono">Teléfono</label>
+                  <input class="form-control" type="tel" id="telefono" name="telefono" placeholder="600 000 000" autocomplete="tel" inputmode="tel" pattern="[0-9 +]{9,15}" required>
+                  <div class="invalid-feedback">Escribe un teléfono de al menos 9 cifras.</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 2. Dirección -->
+          <section class="card mb-4" aria-labelledby="paso-direccion">
+            <div class="card-header"><h2 class="fs-6 fw-bold mb-0" id="paso-direccion">2. Dirección de envío</h2></div>
+            <div class="card-body p-4">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="nombre">Nombre</label>
+                  <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="given-name" minlength="2" required>
+                  <div class="invalid-feedback">Escribe tu nombre.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="apellidos">Apellidos</label>
+                  <input class="form-control" type="text" id="apellidos" name="apellidos" autocomplete="family-name" minlength="2" required>
+                  <div class="invalid-feedback">Escribe tus apellidos.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="direccion">Dirección</label>
+                  <input class="form-control" type="text" id="direccion" name="direccion" placeholder="Calle, número, piso y puerta" autocomplete="street-address" minlength="5" required>
+                  <div class="invalid-feedback">Escribe la dirección completa.</div>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="cp">Código postal</label>
+                  <input class="form-control" type="text" id="cp" name="cp" placeholder="41001" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required>
+                  <div class="invalid-feedback">5 cifras.</div>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="ciudad">Ciudad</label>
+                  <input class="form-control" type="text" id="ciudad" name="ciudad" autocomplete="address-level2" minlength="2" required>
+                  <div class="invalid-feedback">Escribe la ciudad.</div>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="provincia">Provincia</label>
+                  <select class="form-select" id="provincia" name="provincia" autocomplete="address-level1" required>
+                    <option value="" selected disabled>Elige…</option>
+                    <option>A Coruña</option><option>Álava</option><option>Albacete</option><option>Alicante</option>
+                    <option>Almería</option><option>Asturias</option><option>Ávila</option><option>Badajoz</option>
+                    <option>Barcelona</option><option>Bizkaia</option><option>Burgos</option><option>Cáceres</option>
+                    <option>Cádiz</option><option>Cantabria</option><option>Castellón</option><option>Ceuta</option>
+                    <option>Ciudad Real</option><option>Córdoba</option><option>Cuenca</option><option>Gipuzkoa</option>
+                    <option>Girona</option><option>Granada</option><option>Guadalajara</option><option>Huelva</option>
+                    <option>Huesca</option><option>Illes Balears</option><option>Jaén</option><option>La Rioja</option>
+                    <option>Las Palmas</option><option>León</option><option>Lleida</option><option>Lugo</option>
+                    <option>Madrid</option><option>Málaga</option><option>Melilla</option><option>Murcia</option>
+                    <option>Navarra</option><option>Ourense</option><option>Palencia</option><option>Pontevedra</option>
+                    <option>Salamanca</option><option>Santa Cruz de Tenerife</option><option>Segovia</option><option>Sevilla</option>
+                    <option>Soria</option><option>Tarragona</option><option>Teruel</option><option>Toledo</option>
+                    <option>Valencia</option><option>Valladolid</option><option>Zamora</option><option>Zaragoza</option>
+                  </select>
+                  <div class="invalid-feedback">Elige una provincia.</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. Envío -->
+          <section class="card mb-4" aria-labelledby="paso-envio">
+            <div class="card-header"><h2 class="fs-6 fw-bold mb-0" id="paso-envio">3. Método de envío</h2></div>
+            <div class="card-body p-4">
+              <fieldset aria-labelledby="paso-envio">
+                <div class="list-group">
+                  <label class="list-group-item checkout-opcion d-flex gap-3 align-items-center">
+                    <input class="form-check-input flex-shrink-0 mt-0" type="radio" name="envio" value="estandar" checked>
+                    <span class="flex-grow-1"><strong class="d-block">Estándar · 24/48 h</strong><span class="small text-secondary">Gratis a partir de 60&nbsp;€</span></span>
+                    <span class="fw-bold text-nowrap" id="precio-estandar">4,95&nbsp;€</span>
+                  </label>
+                  <label class="list-group-item checkout-opcion d-flex gap-3 align-items-center">
+                    <input class="form-check-input flex-shrink-0 mt-0" type="radio" name="envio" value="urgente">
+                    <span class="flex-grow-1"><strong class="d-block">Urgente · 24 h</strong><span class="small text-secondary">Pedidos antes de las 13:00, en península</span></span>
+                    <span class="fw-bold text-nowrap">9,95&nbsp;€</span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+          </section>
+
+          <!-- 4. Pago -->
+          <section class="card mb-4" aria-labelledby="paso-pago">
+            <div class="card-header"><h2 class="fs-6 fw-bold mb-0" id="paso-pago">4. Pago</h2></div>
+            <div class="card-body p-4">
+              <fieldset aria-labelledby="paso-pago">
+                <div class="list-group">
+                  <label class="list-group-item checkout-opcion d-flex gap-3 align-items-center">
+                    <input class="form-check-input flex-shrink-0 mt-0" type="radio" name="pago" value="tarjeta" checked>
+                    <span class="flex-grow-1"><strong class="d-block">Tarjeta de crédito o débito</strong><span class="small text-secondary">Visa, Mastercard</span></span>
+                  </label>
+                  <label class="list-group-item checkout-opcion d-flex gap-3 align-items-center">
+                    <input class="form-check-input flex-shrink-0 mt-0" type="radio" name="pago" value="bizum">
+                    <span class="flex-grow-1"><strong class="d-block">Bizum</strong><span class="small text-secondary">Con tu número de móvil</span></span>
+                  </label>
+                  <label class="list-group-item checkout-opcion d-flex gap-3 align-items-center">
+                    <input class="form-check-input flex-shrink-0 mt-0" type="radio" name="pago" value="transferencia">
+                    <span class="flex-grow-1"><strong class="d-block">Transferencia bancaria</strong><span class="small text-secondary">El pedido sale al recibir el pago</span></span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="mt-4" id="datos-tarjeta">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="form-label" for="tarjeta-titular">Titular de la tarjeta</label>
+                    <input class="form-control" type="text" id="tarjeta-titular" name="tarjeta-titular" autocomplete="cc-name" minlength="3" required>
+                    <div class="invalid-feedback">Escribe el nombre que aparece en la tarjeta.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="tarjeta-numero">Número de la tarjeta</label>
+                    <input class="form-control" type="text" id="tarjeta-numero" name="tarjeta-numero" placeholder="1234 5678 9012 3456" autocomplete="cc-number" inputmode="numeric" maxlength="19" aria-describedby="tarjeta-ayuda" required>
+                    <div class="form-text" id="tarjeta-ayuda">Tarjeta de prueba: 4242 4242 4242 4242</div>
+                    <div class="invalid-feedback">Revisa el número: deben ser 16 cifras de una tarjeta válida.</div>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <label class="form-label" for="tarjeta-caducidad">Caducidad</label>
+                    <input class="form-control" type="text" id="tarjeta-caducidad" name="tarjeta-caducidad" placeholder="MM/AA" autocomplete="cc-exp" inputmode="numeric" maxlength="5" required>
+                    <div class="invalid-feedback">Formato MM/AA y sin caducar.</div>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <label class="form-label" for="tarjeta-cvc">CVC</label>
+                    <input class="form-control" type="text" id="tarjeta-cvc" name="tarjeta-cvc" placeholder="123" autocomplete="cc-csc" inputmode="numeric" pattern="[0-9]{3,4}" maxlength="4" required>
+                    <div class="invalid-feedback">3 o 4 cifras.</div>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="mt-4 d-none" id="datos-bizum" disabled>
+                <label class="form-label" for="bizum-movil">Móvil asociado a Bizum</label>
+                <input class="form-control" type="tel" id="bizum-movil" name="bizum-movil" placeholder="600 000 000" autocomplete="tel" inputmode="numeric" pattern="[67][0-9]{8}" maxlength="9" required>
+                <div class="invalid-feedback">Un móvil español de 9 cifras que empiece por 6 o 7, sin espacios.</div>
+              </fieldset>
+
+              <fieldset class="mt-4 d-none" id="datos-transferencia" disabled>
+                <div class="alert alert-info mb-0" role="note">Al confirmar te enviaremos los datos bancarios por correo. El pedido se prepara en cuanto recibamos el pago (1 o 2 días laborables).</div>
+              </fieldset>
+            </div>
+          </section>
+
+          <div class="form-check mb-4">
+            <input class="form-check-input" type="checkbox" id="condiciones" name="condiciones" required>
+            <label class="form-check-label" for="condiciones">He leído y acepto las <a class="auth-link" href="#">condiciones de compra</a> y la <a class="auth-link" href="#">política de privacidad</a></label>
+            <div class="invalid-feedback">Debes aceptar las condiciones para continuar.</div>
+          </div>
+
+          <button class="btn btn-primary w-100 py-3" type="submit">PAGAR&nbsp;<span id="boton-total"></span></button>
+          <p class="small text-secondary mt-3 mb-0 d-flex gap-2 align-items-center"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Pago de demostración: los datos de la tarjeta no se envían ni se guardan en ningún sitio.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Modal de Bootstrap: avisa al usuario de que la compra se ha realizado -->
+<div class="modal fade feedback-modal" id="modal-compra" tabindex="-1" aria-labelledby="modal-compra-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="modal-compra-titulo">¡Compra realizada!</h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body d-flex align-items-start gap-3">
+        <span class="feedback-modal__icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+        <div>
+          <p class="mb-2">Tu pedido <strong id="compra-numero"></strong> está confirmado.</p>
+          <p class="mb-2">Total: <strong id="compra-total"></strong>. Llegará en <span id="compra-entrega"></span>.</p>
+          <p class="mb-0">Te hemos enviado el resumen a <strong id="compra-email"></strong>.</p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-white" data-bs-dismiss="modal">Cerrar</button>
+        <a class="btn btn-dark" href="novedades.html">Seguir comprando</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Newsletter ===== -->
+<section class="newsletter" aria-labelledby="newsletter-titulo">
+  <div class="container newsletter__inner">
+    <div class="newsletter__text">
+      <h2 class="newsletter__title" id="newsletter-titulo">Entérate antes de las ofertas</h2>
+      <p class="newsletter__lead">Novedades, ofertas y consejos de pesca en tu correo. Sin spam.</p>
+    </div>
+    <div class="newsletter__action">
+      <form class="newsletter__form" name="newsletter" method="post" data-netlify="true" data-netlify-form>
+        <input type="hidden" name="form-name" value="newsletter">
+        <label class="sr-only" for="newsletter-email">Correo electrónico</label>
+        <input class="newsletter__input" id="newsletter-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+        <button class="newsletter__btn" type="submit">SUSCRIBIRME</button>
+      </form>
+      <p class="form__status" data-status-for="newsletter" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Pie de página ===== -->
+<footer class="footer" id="pie">
+  <!-- Rejilla de Bootstrap: 1 columna en móvil, 2 desde 600px y 4 desde 1100px -->
+  <div class="container footer__inner">
+    <div class="row gx-4 gx-lg-5 gy-4">
+      <div class="col-12 col-sm-6 col-lg-4 footer__brand">
+        <a class="logo" href="index.html"><span class="logo__mark"><svg class="icon" aria-hidden="true"><use href="#i-fish"/></svg></span><span class="logo__text">REINA BASS PRO</span></a>
+        <p class="footer__about">Tu tienda de pesca deportiva especializada en black bass, depredadores y ciprínidos.</p>
+      </div>
+      <nav class="col-12 col-sm-6 col-lg-2 footer__col" aria-label="Tienda">
+        <h2 class="footer__heading">Tienda</h2>
+        <ul class="footer__list">
+          <li><a href="categoria.html">Depredadores</a></li>
+          <li><a href="categoria.html">Ciprínidos</a></li>
+          <li><a href="categoria.html?oferta=1">Ofertas</a></li>
+          <li><a href="novedades.html">Novedades</a></li>
+        </ul>
+      </nav>
+      <nav class="col-12 col-sm-6 col-lg-3 footer__col" aria-label="Ayuda">
+        <h2 class="footer__heading">Ayuda</h2>
+        <ul class="footer__list">
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+        </ul>
+      </nav>
+      <div class="col-12 col-sm-6 col-lg-3 footer__col">
+        <h2 class="footer__heading">Contacto</h2>
+        <ul class="footer__list footer__list--contact">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> <a href="tel:+34600000000">+34 600 000 000</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Tu dirección, Tu ciudad</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <!-- INICIO LICENCIA CREATIVE COMMONS -->
+      <p class="license" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+        <span class="license__text">
+          <a class="license__link" property="dct:title" rel="cc:attributionURL" href="#">Reina Bass Pro</a>
+          por <span property="cc:attributionName">José Carlos Reina</span> se distribuye bajo una
+          <a class="license__link" href="http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">Licencia CC BY-NC-SA 4.0</a>
+        </span>
+        <span class="license__icons" aria-hidden="true">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="">
+        </span>
+      </p>
+      <!-- FIN LICENCIA CREATIVE COMMONS -->
+      <ul class="footer__legal d-flex gap-4"><li><a href="#">Aviso legal</a></li><li><a href="#">Cookies</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<!-- Aviso "añadido al carrito": componente Toast de Bootstrap (lo muestra script.js) -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast" data-toast role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-body d-flex align-items-center gap-2">
+      <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+      <span class="flex-grow-1" data-toast-text></span>
+      <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="toast" aria-label="Cerrar aviso"></button>
+    </div>
+  </div>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="js/pago.js"></script>
+</body>
+</html>

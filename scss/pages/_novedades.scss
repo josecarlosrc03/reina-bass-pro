@@ -1,0 +1,57 @@
+// ==========================================================================
+// PÁGINA DE NOVEDADES (novedades.html)
+//
+// Construida con la rejilla de Bootstrap (.row, .row-cols-*, .col, .g-4), tarjetas
+// (.card), insignias (.badge), barra de progreso (.progress), botones de opción
+// (.btn-check), acordeón (.accordion) y alerta descartable (.alert).
+// Aquí solo va la tarjeta del producto estrella.
+// ==========================================================================
+
+// Foto del producto estrella: caja clara con el borde y la sombra de la tienda
+.novedades-estrella__media {
+  display: grid; place-items: center; padding: 2rem;
+  background: var(--color-paper); border-bottom: var(--border);
+}
+.novedades-estrella__img {
+  width: 100%; max-width: 340px; aspect-ratio: 1; object-fit: cover;
+  border: var(--border); box-shadow: var(--shadow);
+}
+
+// A partir del punto de corte "md" de la tienda (900px) la foto va al lado del texto
+@media (min-width: 900px) {
+  .novedades-estrella__media { border-bottom: 0; border-right: var(--border); }
+}
+
+// ==========================================================================
+// FICHA DE LA NOVEDAD (novedad.html)
+//
+// Carrusel (.carousel), pestañas (.nav-tabs), tabla (.table), grupo de entrada
+// (.input-group) y alerta (.alert) de Bootstrap. El contenido lo rellena
+// js/novedad.js según el producto pedido en la dirección (?id=...).
+// ==========================================================================
+
+// ---------- Galería: caja con el borde y la sombra de la tienda ----------
+.galeria { border: var(--border); box-shadow: var(--shadow-lg); background: var(--color-paper); overflow: hidden; }
+.galeria__img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+
+// Las flechas por defecto son blancas y se pierden sobre fotos claras: se ponen sobre un cuadro azul marino
+.galeria .carousel-control-prev-icon,
+.galeria .carousel-control-next-icon {
+  width: 2.5rem; height: 2.5rem; background-size: 50%;
+  background-color: var(--color-navy); border: 2px solid var(--color-white);
+}
+.galeria .carousel-indicators [data-bs-target] {
+  width: 28px; height: 8px; border: 2px solid var(--color-white);
+  background-color: var(--color-navy); opacity: .5;
+}
+.galeria .carousel-indicators .active { opacity: 1; }
+
+// ---------- Selector de cantidad: .input-group de Bootstrap ----------
+// (el comportamiento de + y − lo da script.js a través de data-qty)
+.qty-group { flex: 0 0 auto; flex-wrap: nowrap; width: 9rem; }
+.qty-group .btn,
+.qty-group .btn:hover,
+.qty-group .btn:active { transform: none; box-shadow: none; }
+
+// ---------- Pestañas: el panel va en una caja blanca pegada a la pestaña ----------
+.ficha-tabs .tab-content { padding: 1.5rem; border: var(--border); border-top: 0; background: var(--color-white); }

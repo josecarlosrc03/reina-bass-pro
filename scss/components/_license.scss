@@ -1,0 +1,25 @@
+/* ---------- Licencia Creative Commons (footer) ---------- */
+.license {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 0;
+}
+.license__text { color: inherit; }
+.license__link { text-decoration: underline; text-underline-offset: 2px; }
+.license__link:hover { text-decoration-thickness: 2px; }
+
+/* Grupo de iconos: siempre en fila, nunca en columna */
+.license__icons {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 4px;
+}
+.license__icon {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+}

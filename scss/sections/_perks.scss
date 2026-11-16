@@ -1,0 +1,12 @@
+/* ---------- Ventajas ---------- */
+.perks { display: flex; background: var(--color-white); border-bottom: var(--border); }
+.perk { display: flex; flex: 1; align-items: center; gap: 16px; padding: 28px 24px; }
+.perk + .perk { border-left: var(--border); }
+.perk__icon {
+  display: grid; flex-shrink: 0; place-items: center; width: 52px; height: 52px;
+  border: var(--border); box-shadow: 2px 2px 0 var(--color-navy);
+  background: var(--color-green-light); font-size: 26px;
+}
+.perk__title { display: block; font-size: 15px; line-height: 1.25; }
+.perk__text { font-size: 13px; color: #475569; }
+

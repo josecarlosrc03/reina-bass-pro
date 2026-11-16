@@ -60,32 +60,71 @@
       <button class="search__btn" type="submit" aria-label="Buscar"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
     </form>
     <div class="header__actions">
-      <a class="icon-btn" href="#" aria-label="Carrito de la compra"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg><span class="icon-btn__badge" data-cart-count hidden>0</span></a>
-      <a class="icon-btn" href="#" aria-label="Mi cuenta"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
+      <a class="icon-btn" href="pago.html" aria-label="Carrito de la compra"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg><span class="icon-btn__badge" data-cart-count hidden>0</span></a>
+      <a class="icon-btn" href="login.html" aria-label="Mi cuenta"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
     </div>
   </div>
 </header>
 
-<!-- ===== Navegación secundaria ===== -->
-<nav class="subnav" aria-label="Secciones de la tienda">
+<!-- ===== Navegación secundaria: navbar de Bootstrap con menús desplegables ===== -->
+<nav class="navbar navbar-expand-md subnav" aria-label="Secciones de la tienda">
   <div class="container subnav__inner">
-    <ul class="subnav__list">
-      <li><a class="subnav__link subnav__link--offer" href="categoria.html?oferta=1">OFERTAS ▼</a></li>
-      <li><a class="subnav__link" href="categoria.html">MARCAS ▼</a></li>
-      <li><a class="subnav__link" href="categoria.html">NOVEDADES ▼</a></li>
-      <li><a class="subnav__link" href="categoria.html">MATERIAL ▼</a></li>
-      <li><a class="subnav__link" href="index.html#contacto">CONTACTO</a></li>
-    </ul>
-    <p class="subnav__hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</p>
+    <button class="navbar-toggler subnav__toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-secciones" aria-controls="menu-secciones" aria-expanded="false" aria-label="Abrir el menú de secciones">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span> Menú
+    </button>
+    <div class="collapse navbar-collapse" id="menu-secciones">
+      <ul class="navbar-nav subnav__list">
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link subnav__link--offer" type="button" data-bs-toggle="dropdown" aria-expanded="false">OFERTAS</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?oferta=1">Todas las ofertas</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=zoom-pro-pack6">Cangrejo Zoom Pro · -15&nbsp;%</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><span class="dropdown-item-text small">Código <strong>BIENVENIDO10</strong>: -10&nbsp;% en tu primer pedido</span></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">MARCAS</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?marca=Abu%20Garcia">Abu Garcia</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Major">Major</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Sikkario">Sikkario</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Zoom">Zoom</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">NOVEDADES</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="novedades.html">Todas las novedades</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="novedad.html?id=abu-elite-80h">Caña Abu García Elite 80 H</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=major-pro-3000">Carrete Major Pro 3000</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=pack-iniciacion">Pack iniciación Black Bass</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">MATERIAL</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?tipo=cana">Cañas</a></li>
+            <li><a class="dropdown-item" href="categoria.html?tipo=carrete">Carretes</a></li>
+            <li><a class="dropdown-item" href="categoria.html?tipo=senuelo">Señuelos</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link subnav__link" href="index.html#contacto">CONTACTO</a></li>
+      </ul>
+      <p class="subnav__hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</p>
+    </div>
   </div>
 </nav>
 
 <main class="page" id="contenido">
   <div class="container">
-    <nav class="breadcrumb" aria-label="Migas de pan">
-      <a class="breadcrumb__link" href="index.html">Inicio</a><span aria-hidden="true">/</span>
-      <a class="breadcrumb__link" href="categoria.html">Depredadores</a><span aria-hidden="true">/</span>
-      <span class="breadcrumb__current" aria-current="page">Caña Abu García 75 MH</span>
+    <nav aria-label="Migas de pan">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a class="breadcrumb__link" href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item"><a class="breadcrumb__link" href="categoria.html">Depredadores</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Caña Abu García 75 MH</li>
+      </ol>
     </nav>
 
     <article class="detail">
@@ -115,7 +154,7 @@
             <output class="qty__value" id="qty" aria-live="polite">1</output>
             <button class="qty__btn qty__btn--plus" type="button" data-qty="1" aria-label="Añadir una unidad">+</button>
           </div>
-          <button class="btn buy__btn" type="button" data-add data-name="Caña Abu García 75 MH" data-qty-source="#qty">COMPRAR</button>
+          <button class="btn btn-dark buy__btn" type="button" data-add data-name="Caña Abu García 75 MH" data-qty-source="#qty">COMPRAR</button>
         </div>
 
         <ul class="trust">
@@ -157,33 +196,33 @@
     <section class="related" aria-labelledby="related-titulo">
       <h2 class="related__title" id="related-titulo">También te puede interesar</h2>
       <div class="products products--3">
-<article class="card">
+<article class="card card--product">
   <div class="card__media"><img class="card__img" src="img/carrete.png" alt="Carrete de spinning Major" loading="lazy"></div>
-  <div class="card__body">
+  <div class="card-body">
     <p class="card__brand">Major</p>
-    <h3 class="card__title">Carrete Major</h3>
+    <h3 class="card-title card__title">Carrete Major</h3>
     <p class="price">120€</p>
   </div>
-  <button type="button" class="btn btn--sm card__btn" data-add data-name="Carrete Major">COMPRAR</button>
+  <button type="button" class="btn btn-dark btn-sm card__btn" data-add data-name="Carrete Major">COMPRAR</button>
 </article>
-<article class="card">
+<article class="card card--product">
   <div class="card__media"><img class="card__img" src="img/swimbait.png" alt="Señuelo swimbait Pato Hard Sikkario" loading="lazy"></div>
-  <div class="card__body">
+  <div class="card-body">
     <p class="card__brand">Sikkario</p>
-    <h3 class="card__title">Pato Hard Sikkario</h3>
+    <h3 class="card-title card__title">Pato Hard Sikkario</h3>
     <p class="price">635€</p>
   </div>
-  <button type="button" class="btn btn--sm card__btn" data-add data-name="Pato Hard Sikkario">COMPRAR</button>
+  <button type="button" class="btn btn-dark btn-sm card__btn" data-add data-name="Pato Hard Sikkario">COMPRAR</button>
 </article>
-<article class="card">
-  <span class="badge">-11%</span>
+<article class="card card--product">
+  <span class="badge bg-danger">-11%</span>
   <div class="card__media"><img class="card__img" src="img/cangrejo.png" alt="Señuelo cangrejo Zoom" loading="lazy"></div>
-  <div class="card__body">
+  <div class="card-body">
     <p class="card__brand">Zoom</p>
-    <h3 class="card__title">Cangrejo Zoom</h3>
+    <h3 class="card-title card__title">Cangrejo Zoom</h3>
     <p class="price"><s class="price__old">10€</s> <span class="price__now">8,95€</span></p>
   </div>
-  <button type="button" class="btn btn--sm card__btn" data-add data-name="Cangrejo Zoom">COMPRAR</button>
+  <button type="button" class="btn btn-dark btn-sm card__btn" data-add data-name="Cangrejo Zoom">COMPRAR</button>
 </article>
       </div>
     </section>
@@ -211,61 +250,74 @@
 
 <!-- ===== Pie de página ===== -->
 <footer class="footer" id="pie">
+  <!-- Rejilla de Bootstrap: 1 columna en móvil, 2 desde 600px y 4 desde 1100px -->
   <div class="container footer__inner">
-    <div class="footer__brand">
-      <a class="logo" href="index.html"><span class="logo__mark"><svg class="icon" aria-hidden="true"><use href="#i-fish"/></svg></span><span class="logo__text">REINA BASS PRO</span></a>
-      <p class="footer__about">Tu tienda de pesca deportiva especializada en black bass, depredadores y ciprínidos.</p>
-    </div>
-    <nav class="footer__col" aria-label="Tienda">
-      <h2 class="footer__heading">Tienda</h2>
-      <ul class="footer__list">
-        <li><a href="categoria.html">Depredadores</a></li>
-        <li><a href="categoria.html">Ciprínidos</a></li>
-        <li><a href="categoria.html?oferta=1">Ofertas</a></li>
-        <li><a href="categoria.html">Novedades</a></li>
-      </ul>
-    </nav>
-    <nav class="footer__col" aria-label="Ayuda">
-      <h2 class="footer__heading">Ayuda</h2>
-      <ul class="footer__list">
-        <li><a href="#">Envíos y entregas</a></li>
-        <li><a href="#">Cambios y devoluciones</a></li>
-        <li><a href="#">Preguntas frecuentes</a></li>
-        <li><a href="#">Política de privacidad</a></li>
-      </ul>
-    </nav>
-    <div class="footer__col footer__col--wide">
-      <h2 class="footer__heading">Contacto</h2>
-      <ul class="footer__list footer__list--contact">
-        <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> <a href="tel:+34600000000">+34 600 000 000</a></li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Tu dirección, Tu ciudad</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</li>
-      </ul>
+    <div class="row gx-4 gx-lg-5 gy-4">
+      <div class="col-12 col-sm-6 col-lg-4 footer__brand">
+        <a class="logo" href="index.html"><span class="logo__mark"><svg class="icon" aria-hidden="true"><use href="#i-fish"/></svg></span><span class="logo__text">REINA BASS PRO</span></a>
+        <p class="footer__about">Tu tienda de pesca deportiva especializada en black bass, depredadores y ciprínidos.</p>
+      </div>
+      <nav class="col-12 col-sm-6 col-lg-2 footer__col" aria-label="Tienda">
+        <h2 class="footer__heading">Tienda</h2>
+        <ul class="footer__list">
+          <li><a href="categoria.html">Depredadores</a></li>
+          <li><a href="categoria.html">Ciprínidos</a></li>
+          <li><a href="categoria.html?oferta=1">Ofertas</a></li>
+          <li><a href="novedades.html">Novedades</a></li>
+        </ul>
+      </nav>
+      <nav class="col-12 col-sm-6 col-lg-3 footer__col" aria-label="Ayuda">
+        <h2 class="footer__heading">Ayuda</h2>
+        <ul class="footer__list">
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+        </ul>
+      </nav>
+      <div class="col-12 col-sm-6 col-lg-3 footer__col">
+        <h2 class="footer__heading">Contacto</h2>
+        <ul class="footer__list footer__list--contact">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> <a href="tel:+34600000000">+34 600 000 000</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Tu dirección, Tu ciudad</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</li>
+        </ul>
+      </div>
     </div>
   </div>
-<div class="footer__bottom">
-    <div class="container footer__bottom-inner">
-      
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner d-flex flex-wrap justify-content-between align-items-center gap-3">
       <!-- INICIO LICENCIA CREATIVE COMMONS -->
-      <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
-        <a property="dct:title" rel="cc:attributionURL" href="#">Reina Bass Pro</a> por 
-        <span property="cc:attributionName">José Carlos Reina</span> se distribuye bajo una 
-        <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">
-          Licencia CC BY-NC-SA 4.0
-          <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="">
-          <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="">
-          <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="">
-          <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="">
-        </a>
+      <p class="license" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+        <span class="license__text">
+          <a class="license__link" property="dct:title" rel="cc:attributionURL" href="#">Reina Bass Pro</a>
+          por <span property="cc:attributionName">José Carlos Reina</span> se distribuye bajo una
+          <a class="license__link" href="http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">Licencia CC BY-NC-SA 4.0</a>
+        </span>
+        <span class="license__icons" aria-hidden="true">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="">
+          <img class="license__icon" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="">
+        </span>
       </p>
       <!-- FIN LICENCIA CREATIVE COMMONS -->
-
-      <ul class="footer__legal"><li><a href="#">Aviso legal</a></li><li><a href="#">Cookies</a></li></ul>
+      <ul class="footer__legal d-flex gap-4"><li><a href="#">Aviso legal</a></li><li><a href="#">Cookies</a></li></ul>
     </div>
   </div>
 </footer>
 
-<div class="toast" data-toast role="status" aria-live="polite"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span></span></div>
+<!-- Aviso "añadido al carrito": componente Toast de Bootstrap (lo muestra script.js) -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast" data-toast role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-body d-flex align-items-center gap-2">
+      <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+      <span class="flex-grow-1" data-toast-text></span>
+      <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="toast" aria-label="Cerrar aviso"></button>
+    </div>
+  </div>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

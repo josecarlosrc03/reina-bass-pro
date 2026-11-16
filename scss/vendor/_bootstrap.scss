@@ -1,0 +1,74 @@
+// ==========================================================================
+// BOOTSTRAP 5.3.9 — importado por módulos (node_modules/bootstrap/scss)
+//
+// Se importa por partes, y no con "bootstrap.scss" entero, para incluir solo
+// lo que usa la tienda y para que no choque con el CSS propio que ya existía.
+//
+//   NO SE IMPORTAN A PROPÓSITO
+//   reboot   reescribe los estilos base de toda la página (legend a todo el ancho,
+//            color y subrayado de los enlaces, márgenes de títulos y párrafos,
+//            alineación de los iconos SVG...). Ese papel lo hace el reset propio
+//            de la tienda (base/_reset.scss), así que la tienda existente no cambia.
+//   type     depende de reboot (hace @extend de h1-h6). Lo único que se usaba,
+//            .small, está definido en components/_bootstrap-components.scss.
+//
+//   NO SE IMPORTAN PORQUE NINGUNA PÁGINA LOS USA (para no engordar el CSS)
+//   pagination, button-group, tooltip, popover, spinners, offcanvas, placeholders
+//
+// Se usa @import (y no @use) porque Bootstrap 5 todavía no es compatible con
+// el sistema de módulos de SASS. El aviso de deprecación se silencia al compilar.
+// ==========================================================================
+
+@use "sass:map";
+
+// 1. Tema: nuestras variables van ANTES que las de Bootstrap (que son !default)
+@import "../abstracts/bootstrap-theme";
+
+// 2. Funciones y variables de Bootstrap
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+
+// 3. Colores propios añadidos al mapa del tema: .bg-sand, .text-navy, .btn-tan, .btn-white...
+$theme-colors: map.merge(
+  $theme-colors,
+  (
+    "sand":  $rbp-sand,
+    "navy":  $rbp-navy,
+    "tan":   $rbp-tan,
+    "white": #fff
+  )
+);
+
+// 4. Mapas, mixins y utilidades (no generan CSS todavía)
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+// 5. Componentes
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/containers";   // .container (configurado como el de la tienda)
+@import "bootstrap/scss/grid";         // .row, .col-*, .g-*: todas las páginas nuevas y el pie
+@import "bootstrap/scss/tables";       // especificaciones de la ficha de novedad
+@import "bootstrap/scss/forms";        // login, registro y pago
+@import "bootstrap/scss/buttons";      // todos los botones de la web
+@import "bootstrap/scss/transitions";  // fade y collapse (modal, alertas, acordeón, menú)
+@import "bootstrap/scss/dropdown";     // menús desplegables de la barra de secciones
+@import "bootstrap/scss/nav";          // pestañas de la ficha
+@import "bootstrap/scss/navbar";       // barra de secciones
+@import "bootstrap/scss/card";         // tarjetas de producto y pasos del pago
+@import "bootstrap/scss/accordion";    // preguntas frecuentes de novedades
+@import "bootstrap/scss/breadcrumb";   // migas de pan
+@import "bootstrap/scss/badge";        // insignias de novedad y descuento
+@import "bootstrap/scss/alert";        // avisos de envío, carrito vacío y transferencia
+@import "bootstrap/scss/progress";     // remesa reservada y envío gratis
+@import "bootstrap/scss/list-group";   // resumen del pedido y opciones de envío y pago
+@import "bootstrap/scss/close";        // botón X de modales, alertas y avisos
+@import "bootstrap/scss/toasts";       // aviso "añadido al carrito"
+@import "bootstrap/scss/modal";        // inicio de sesión, registro y compra realizada
+@import "bootstrap/scss/carousel";     // galería de la ficha de novedad
+
+// 6. Ayudantes y clases de utilidad (.d-flex, .mt-3, .w-100, .text-center...)
+@import "bootstrap/scss/helpers";
+@import "bootstrap/scss/utilities/api";

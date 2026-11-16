@@ -1,0 +1,45 @@
+/* ---------- Subnavegación: barra de navegación de Bootstrap ----------
+   .navbar + .navbar-expand-md: en pantallas anchas los enlaces van en fila;
+   por debajo de 900px se pliegan tras el botón "Menú" (.navbar-toggler + .collapse).
+   Cada sección abre un menú desplegable (.dropdown). Colores y tamaños salen del
+   tema; aquí va la línea verde bajo el enlace, el granate de "Ofertas" y el botón. */
+.subnav {
+  --bs-navbar-padding-y: 0;
+  --bs-navbar-nav-link-padding-x: 0;
+  background: var(--color-white);
+  border-bottom: var(--border);
+}
+.subnav__inner { min-height: 64px; }
+
+.subnav__link {
+  border: 0; border-bottom: 3px solid transparent; background: none;
+  font-size: 14px; font-weight: 700; letter-spacing: .02em; white-space: nowrap;
+}
+.subnav__link:hover,
+.subnav__link.show,
+.subnav__link.active { border-bottom-color: var(--color-green); }
+.subnav .navbar-nav .subnav__link--offer { color: var(--color-wine); }
+
+/* Botón "Menú" (solo en pantallas estrechas) */
+.subnav__toggler {
+  display: inline-flex; align-items: center; gap: 8px; margin-block: 12px;
+  border: var(--border); color: var(--color-navy); font-weight: 800;
+}
+.subnav__toggler .navbar-toggler-icon { width: 1.25em; height: 1.25em; }
+
+.subnav__hours {
+  display: flex; align-items: center; gap: 6px; margin: 0; padding-block: 8px;
+  font-size: 14px; font-weight: 600; color: var(--color-slate); white-space: nowrap;
+}
+
+/* Menú desplegado en fila (≥ 900px) */
+@media (min-width: 900px) {
+  .subnav__list { gap: 40px; }
+  .subnav__hours { margin-left: auto; }
+}
+
+/* Menú plegado (< 900px): los enlaces van en columna y sin la línea inferior */
+@media (max-width: 899.98px) {
+  .subnav .navbar-collapse { padding-bottom: 12px; border-top: 2px dashed rgba(15, 23, 42, .2); }
+  .subnav__link { border-bottom: 0; }
+}

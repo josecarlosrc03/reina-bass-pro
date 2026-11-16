@@ -1,0 +1,9 @@
+/* ---------- Movimiento reducido: sin animaciones ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+
+  /* El slider pasa a ser una tira que se desliza con el dedo o el ratón (scroll-snap) */
+  .slider__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .slider__slide { flex: 0 0 100%; scroll-snap-align: start; }
+  .slider__dots, .slider__pause, .slider__pause-input { display: none; }
+}

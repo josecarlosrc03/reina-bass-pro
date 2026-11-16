@@ -1,0 +1,11 @@
+/* ==========================================================================
+   6. BLOQUES DE PÁGINA
+   ========================================================================== */
+
+/* ---------- Barra superior ---------- */
+.topbar { background: var(--color-navy); color: var(--color-sand); font-size: 13px; font-weight: 600; }
+.topbar__inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 8px; }
+.topbar__list { display: flex; gap: 24px; }
+.topbar__item { display: flex; align-items: center; gap: 6px; }
+.topbar__link:hover { color: var(--color-white); }
+

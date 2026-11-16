@@ -1,0 +1,14 @@
+/* ---------- Newsletter ---------- */
+.newsletter { border-top: var(--border); background: var(--color-navy); color: var(--color-white); }
+.newsletter__inner { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px; padding-block: 56px; }
+.newsletter__text { flex: 1 1 280px; min-width: 0; }
+.newsletter__title { font-size: 32px; font-weight: 800; line-height: 1.15; }
+.newsletter__lead { margin-top: 8px; color: #cbd5e1; }
+.newsletter__action { flex: 1 1 280px; min-width: 0; }
+.newsletter__form { display: flex; border: 2px solid var(--color-sand); background: var(--color-white); }
+.newsletter__input { flex: 1; min-width: 0; padding: 16px; border: 0; background: transparent; outline: none; color: var(--color-navy); }
+.newsletter__btn { padding: 0 28px; border: 0; border-left: 2px solid var(--color-sand); background: var(--color-green); color: var(--color-white); font-weight: 800; cursor: pointer; }
+.newsletter__btn:hover { background: var(--color-sand); color: var(--color-navy); }
+.newsletter .form__status--ok { color: var(--color-green-light); }
+.newsletter .form__status--error { color: #fca5a5; }
+

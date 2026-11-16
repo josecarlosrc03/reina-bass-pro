@@ -1,0 +1,30 @@
+/* ==========================================================================
+   1. VARIABLES
+   ========================================================================== */
+:root {
+  /* Colores (extraídos del diseño de Figma) */
+  --color-sand: #ded2aa;
+  --color-sand-light: #efe8cf;
+  --color-navy: #0f172a;
+  --color-green: #2e8736;
+  --color-green-light: #ace6a7;
+  --color-tan: #c1a387;
+  --color-wine: #953e45;
+  --color-red: #ef4444;
+  --color-slate: #64748b;
+  --color-bg: #f1f5f9;
+  --color-paper: #f8fafc;
+  --color-white: #fff;
+
+  /* Bordes y sombras "duras" */
+  --border: 2px solid var(--color-navy);
+  --shadow-sm: 3px 3px 0 var(--color-navy);
+  --shadow: 4px 4px 0 var(--color-navy);
+  --shadow-lg: 8px 8px 0 var(--color-navy);
+
+  /* Tipografía y medidas */
+  --font-base: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --container-width: 1280px;
+}
+
+

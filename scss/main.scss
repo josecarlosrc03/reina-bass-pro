@@ -1,0 +1,76 @@
+// ==========================================================================
+// REINA BASS PRO — Hoja de estilos (SASS)
+//
+// Este es el ÚNICO punto de entrada de los estilos. Se compila a
+// reina-bass-pro/style.css, que es el único CSS que cargan todas las páginas.
+//
+//   npm run sass         compila una vez
+//   npm run sass:watch   recompila al guardar cualquier .scss
+//
+// Metodología: BEM (bloque__elemento--modificador)
+//
+// ESTRUCTURA
+//   abstracts/   variables (design tokens) y tema de Bootstrap
+//   vendor/      Bootstrap, importado por módulos
+//   base/        reset, utilidades, animaciones, responsive y movimiento reducido
+//   layout/      contenedor y secciones, barra superior, cabecera, subnav y pie
+//   components/  piezas reutilizables: botones, insignias, tarjetas, formularios...
+//   sections/    bloques de la portada: hero, slider, categorías, ventajas...
+//   pages/       páginas internas: cabecera de página, listado y ficha de producto
+//
+// IMPORTANTE: el orden de los @use es el orden de la cascada. Se mantiene el
+// mismo que tenía el CSS original, así que no lo cambies sin comprobar el resultado.
+// ==========================================================================
+
+// 1. Variables y Bootstrap (el tema de Bootstrap se define en abstracts/_bootstrap-theme.scss)
+@use "abstracts/variables";
+@use "vendor/bootstrap";
+
+// 2. Base
+@use "base/reset";
+@use "base/utilities";
+
+// 3. Layout: contenedor y secciones
+@use "layout/container";
+
+// 4. Componentes reutilizables
+@use "components/buttons";
+@use "components/badges";
+@use "components/rating";
+@use "components/card";
+@use "components/choice";
+@use "components/forms";
+@use "components/toast";
+@use "components/feedback-modal";
+@use "components/bootstrap-components";
+
+// 5. Bloques de página (de arriba abajo)
+@use "layout/topbar";
+@use "layout/header";
+@use "layout/subnav";
+@use "sections/hero";
+@use "sections/categories";
+@use "sections/perks";
+@use "sections/promo";
+@use "sections/brands";
+@use "sections/tips";
+@use "sections/contact";
+@use "sections/newsletter";
+@use "layout/footer";
+@use "sections/slider";
+
+// 6. Páginas internas
+@use "pages/page-header";
+@use "pages/listing";
+@use "pages/product-detail";
+@use "pages/auth";
+@use "pages/novedades";
+@use "pages/checkout";
+
+// 7. Animaciones, responsive y movimiento reducido
+@use "base/animations";
+@use "base/responsive";
+@use "base/reduced-motion";
+
+// 8. Licencia Creative Commons (va al final, como en el CSS original)
+@use "components/license";

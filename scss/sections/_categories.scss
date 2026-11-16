@@ -1,0 +1,12 @@
+/* ---------- Categorías (columnas del diseño de Figma) ---------- */
+.categories { display: flex; background: var(--color-sand); border-bottom: var(--border); }
+.category { display: flex; flex: 1; flex-direction: column; align-items: center; gap: 28px; min-width: 0; padding: 40px; }
+.category + .category { border-left: 1px solid var(--color-paper); }
+.category__frame { position: relative; width: 100%; overflow: hidden; padding: 20px; border: 2px solid var(--color-paper); background: var(--color-green); }
+.category__img { width: 100%; aspect-ratio: 640 / 520; object-fit: cover; background: #1f6228; transition: transform .35s; }
+.category:hover .category__img { transform: scale(1.03); }
+.category__tag { position: absolute; top: 34px; left: 34px; padding: 6px 10px; border: 2px solid var(--color-paper); background: var(--color-navy); color: var(--color-white); font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+.category__info { display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: 560px; text-align: center; }
+.category__title { font-size: 28px; font-weight: 800; }
+.category__text { color: #334155; }
+

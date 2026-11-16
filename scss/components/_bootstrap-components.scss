@@ -1,0 +1,21 @@
+// ---------- Ajustes de componentes de Bootstrap ----------
+// Los colores y medidas de estos componentes salen del tema
+// (abstracts/_bootstrap-theme.scss). Aquí solo está lo que el tema no puede
+// expresar con variables: el borde duro de la tienda y el peso de la letra.
+
+// Barra de progreso: mismo borde azul marino que el resto de cajas
+.progress { border: var(--border); }
+
+// Acordeón: el título de cada pregunta en negrita
+.accordion-button { font-weight: 700; }
+
+// Menú desplegable: sombra dura de la tienda (el tema tiene las sombras automáticas desactivadas)
+.dropdown-menu { box-shadow: var(--shadow); }
+.dropdown-item { font-weight: 600; }
+
+// Separador del menú: sin "reboot", el <hr> conserva el borde 3D del navegador
+.dropdown-divider { border: 0; border-top: 2px solid var(--bs-dropdown-divider-bg); }
+
+// Texto pequeño (.small). En Bootstrap viene en el módulo "type", que sigue
+// desactivado porque depende de "reboot"; se define aquí con el mismo valor.
+.small { font-size: .875em; }

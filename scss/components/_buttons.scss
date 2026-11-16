@@ -1,0 +1,35 @@
+/* ==========================================================================
+   5. COMPONENTES REUTILIZABLES
+   ========================================================================== */
+
+/* ---------- 5.1 Botones ----------
+   Son los botones de Bootstrap: .btn + una variante de color
+   (.btn-dark, .btn-white, .btn-primary...) y, si hace falta, .btn-sm.
+   Tamaño, colores y tipografía salen del tema (abstracts/_bootstrap-theme.scss).
+   Aquí solo está el "toque" de la marca: borde azul marino, sombra dura y el
+   pequeño salto al pasar el ratón o pulsar. */
+.btn {
+  /* Todas las variantes llevan el borde azul marino de la tienda */
+  --bs-btn-border-color: var(--color-navy);
+  --bs-btn-hover-border-color: var(--color-navy);
+  --bs-btn-active-border-color: var(--color-navy);
+  --bs-btn-disabled-border-color: var(--color-navy);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  box-shadow: var(--shadow-sm);
+  letter-spacing: .02em;
+  transition: transform .12s, box-shadow .12s;
+}
+.btn:hover  { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--color-navy); }
+.btn:active { transform: translate(2px, 2px);  box-shadow: 1px 1px 0 var(--color-navy); }
+
+/* Bootstrap quita el contorno y pinta su propio anillo de foco: se mantiene el de la tienda */
+.btn:focus-visible { outline: 3px solid var(--color-green); outline-offset: 2px; box-shadow: var(--shadow-sm); }
+
+/* Botones de opción (.btn-check): el foco está en el <input>, no en el botón */
+.btn-check:focus-visible + .btn { outline: 3px solid var(--color-green); outline-offset: 2px; }
+
+/* Botón pequeño (tarjetas de producto): sin sombra hasta pasar el ratón */
+.btn-sm { box-shadow: none; }
+.btn-sm:hover { box-shadow: var(--shadow-sm); }
+
+

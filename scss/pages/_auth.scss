@@ -1,0 +1,41 @@
+// ==========================================================================
+// PÁGINAS DE ACCESO: inicio de sesión (login.html) y registro (registro.html)
+//
+// Construidas con la rejilla y los formularios de Bootstrap (.row, .col-*,
+// .form-control, .form-check, .invalid-feedback, validación .was-validated).
+// Aquí solo va lo propio de la marca. Antes este CSS estaba duplicado dentro
+// de un <style> en cada página; ahora todo sale del único style.css.
+// ==========================================================================
+
+.auth-page { background: var(--color-sand); }
+
+// Ancho de lectura de las páginas de acceso (equivale al .container de Bootstrap a 960px)
+.auth-main { max-width: 960px; }
+
+// ---------- Logo ----------
+.auth-brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 24px; font-weight: 800; color: var(--color-navy);
+}
+.auth-brand__mark {
+  display: grid; place-items: center; width: 40px; height: 40px;
+  border: var(--border); box-shadow: 2px 2px 0 var(--color-navy);
+  background: var(--color-green); color: var(--color-white);
+}
+.auth-brand__icon {
+  width: 22px; height: 22px;
+  fill: none; stroke: currentColor; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+
+// ---------- Tarjeta del formulario ----------
+.auth-card { border: var(--border); box-shadow: var(--shadow-lg); background: var(--color-white); }
+.auth-title { font-size: min(1.75rem, calc(1.3rem + .6vw)); line-height: 1.2; }
+.auth-link { color: var(--color-green); font-weight: 700; }
+.auth-link:hover { text-decoration: underline !important; }
+
+// Sin "reboot" las etiquetas son "inline" y ignoran el margen inferior de .form-label
+.auth-card .form-label { display: inline-block; }
+
+// Separador (el <hr> del navegador trae un borde 3D)
+.auth-card hr { border: 0; border-top: 2px solid var(--color-navy); opacity: .15; }

@@ -1,0 +1,6 @@
+/* ---------- 5.7 Aviso (toast) ----------
+   Es el componente Toast de Bootstrap (.toast-container + .toast + .toast-body),
+   que muestra script.js con bootstrap.Toast al añadir un producto al carrito.
+   El fondo azul marino, el borde arena y la sombra verde salen del tema. */
+.toast-body { font-weight: 700; }
+.toast-body .icon { font-size: 1.25rem; color: var(--color-green-light); }

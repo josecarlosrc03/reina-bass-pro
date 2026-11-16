@@ -1,0 +1,43 @@
+// ==========================================================================
+// PÁGINA DE PAGO (pago.html)
+//
+// Basada en el ejemplo "Checkout" de Bootstrap: rejilla (.row, .col-lg-*,
+// .order-lg-*), tarjetas por pasos (.card, .card-header), grupo de lista
+// (.list-group) para el resumen y las opciones, grupos de entrada (.input-group),
+// formularios con validación (.was-validated, .is-valid, .is-invalid), barra de
+// progreso, alertas y el modal de compra realizada.
+// ==========================================================================
+
+// Sin "reboot", las etiquetas son "inline" y no respetan el margen de .form-label
+.checkout .form-label { display: inline-block; }
+
+// Los <fieldset> agrupan campos, pero no deben dibujar el borde del navegador
+.checkout fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+
+.checkout .card-header { padding: .875rem 1.5rem; }
+
+// Opciones de envío y de pago: toda la fila es clicable y la elegida se marca en arena
+.checkout-opcion { cursor: pointer; }
+.checkout-opcion:has(.form-check-input:checked) { background: var(--color-sand-light); }
+
+// El resumen acompaña al bajar, por debajo de la cabecera fija (solo en pantallas anchas)
+@media (min-width: 1100px) {
+  .checkout-resumen { position: sticky; top: 124px; }
+}
+
+// ---------- Líneas del resumen ----------
+.checkout-item__img {
+  flex-shrink: 0; width: 64px; height: 64px; object-fit: cover;
+  border: var(--border); background: var(--color-paper);
+}
+.checkout-item__info { min-width: 0; }
+.checkout-item__remove {
+  padding: 0; border: 0; background: none; cursor: pointer;
+  font-size: .875rem; font-weight: 700; color: var(--color-wine); text-decoration: underline;
+}
+.checkout-qty { flex-wrap: nowrap; width: 7rem; }
+
+// Dentro de un grupo de entrada los botones no "saltan" (se descolocaría el grupo)
+.checkout .input-group .btn,
+.checkout .input-group .btn:hover,
+.checkout .input-group .btn:active { transform: none; box-shadow: none; }

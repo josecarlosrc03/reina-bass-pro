@@ -1,0 +1,15 @@
+{
+  "name": "reina-bass-pro",
+  "private": true,
+  "description": "Tienda Reina Bass Pro. Los estilos se escriben en scss/ y se compilan a reina-bass-pro/style.css",
+  "scripts": {
+    "sass": "sass scss/main.scss reina-bass-pro/style.css --no-source-map --load-path=node_modules --quiet-deps --silence-deprecation=import",
+    "sass:watch": "sass --watch scss/main.scss reina-bass-pro/style.css --no-source-map --load-path=node_modules --quiet-deps --silence-deprecation=import",
+    "build": "sass scss/main.scss reina-bass-pro/style.css --style=compressed --no-source-map --load-path=node_modules --quiet-deps --silence-deprecation=import",
+    "bootstrap:js": "node -e \"const fs=require('fs');fs.mkdirSync('reina-bass-pro/js',{recursive:true});fs.copyFileSync('node_modules/bootstrap/dist/js/bootstrap.bundle.min.js','reina-bass-pro/js/bootstrap.bundle.min.js')\""
+  },
+  "devDependencies": {
+    "bootstrap": "5.3.9",
+    "sass": "1.108.2"
+  }
+}

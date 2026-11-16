@@ -1,0 +1,18 @@
+/* ---------- 5.2 Insignias ----------
+   .eyebrow es propia de la tienda (etiqueta de sección).
+   .badge es la de Bootstrap: .badge + .bg-danger (descuento) o .bg-success (novedad).
+   Tamaño y relleno salen del tema; aquí solo se coloca en la esquina de la tarjeta. */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px;
+  border: var(--border); box-shadow: 2px 2px 0 var(--color-navy);
+  background: var(--color-green); color: var(--color-white);
+  font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+}
+.eyebrow--light { background: var(--color-white); color: var(--color-navy); }
+
+.card--product > .badge {
+  position: absolute; top: -2px; left: -2px; z-index: 2;
+  border: var(--border); line-height: 1.5; letter-spacing: .04em;
+}
+
+

@@ -1,0 +1,16 @@
+/* ==========================================================================
+   7. PÁGINAS INTERNAS
+   ========================================================================== */
+
+/* ---------- 7.1 Cabecera de página y migas de pan ---------- */
+.page { padding-bottom: 72px; border-bottom: var(--border); background: var(--color-sand); }
+.page__header { padding: 24px 0 32px; }
+.page__title { font-size: clamp(32px, 4vw, 48px); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; }
+.page__lead { max-width: 620px; margin-top: 8px; color: #334155; }
+
+/* Migas de pan: componente .breadcrumb de Bootstrap (.breadcrumb-item, .active).
+   El separador "/", su color y el del elemento actual salen del tema. */
+.breadcrumb { margin: 0; padding-top: 20px; font-weight: 600; color: #334155; }
+.breadcrumb__link { text-decoration: underline; text-underline-offset: 3px; }
+.breadcrumb-item.active { font-weight: 800; }
+

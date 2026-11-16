@@ -1,0 +1,181 @@
+// ==========================================================================
+// TEMA DE BOOTSTRAP — Reina Bass Pro
+//
+// Aquí se sobrescriben las variables de Bootstrap (todas llevan !default en
+// Bootstrap, así que ganan las que se definen ANTES de importarlo).
+// Este fichero solo contiene variables de SASS: no genera CSS por sí mismo.
+// Lo importa vendor/_bootstrap.scss.
+//
+// Los colores son los mismos que los de abstracts/_variables.scss (Figma).
+// ==========================================================================
+
+// ---------- Paleta de la marca ----------
+$rbp-navy:  #0f172a;
+$rbp-green: #2e8736;
+$rbp-sand:  #ded2aa;
+$rbp-tan:   #c1a387;
+$rbp-wine:  #953e45;
+$rbp-red:   #ef4444;
+$rbp-slate: #64748b;
+$rbp-bg:    #f1f5f9;
+$rbp-paper: #f8fafc;
+
+// ---------- Colores del tema (.btn-primary, .text-primary, .bg-success...) ----------
+$primary:   $rbp-green;
+$secondary: $rbp-slate;
+$success:   $rbp-green;
+$info:      #0e7490;
+$warning:   #e0a100;   // el amarillo de las estrellas de valoración
+$danger:    $rbp-red;  // el rojo de los descuentos (los errores de formulario usan el granate, más abajo)
+$light:     $rbp-bg;
+$dark:      $rbp-navy;
+
+// ---------- Cuerpo y tipografía ----------
+$body-bg:    $rbp-bg;
+$body-color: $rbp-navy;
+$font-family-sans-serif: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-weight: 800;
+
+// ---------- Estilo "duro": bordes marcados, sin esquinas redondas ----------
+$enable-rounded: false;       // todas las esquinas rectas, como en el diseño
+$enable-shadows: false;       // sin sombras suaves automáticas en los componentes
+$enable-dark-mode: false;     // la tienda solo tiene tema claro (ahorra CSS)
+$border-width: 2px;
+$border-color: $rbp-navy;
+
+// Las clases .shadow, .shadow-sm y .shadow-lg usan estas sombras (offset sin difuminar)
+$box-shadow:    4px 4px 0 $rbp-navy;
+$box-shadow-sm: 3px 3px 0 $rbp-navy;
+$box-shadow-lg: 8px 8px 0 $rbp-navy;
+
+// ---------- Rejilla: mismos puntos de corte que el responsive de la tienda ----------
+$grid-breakpoints: (
+  xs: 0,
+  sm: 600px,
+  md: 900px,
+  lg: 1100px,
+  xl: 1280px,
+  xxl: 1536px
+);
+$container-max-widths: (
+  xl: 1280px
+);
+// El .container de Bootstrap se configura igual que el de la tienda: ancho completo
+// hasta 1280px y 24px de margen a cada lado (Bootstrap usa la mitad de este valor).
+// En móvil, base/_responsive.scss lo reduce a 16px como antes.
+$container-padding-x: 3rem;
+
+// ---------- Formularios ----------
+$input-bg: $rbp-paper;
+$input-border-color: $rbp-navy;
+$input-padding-y: .75rem;
+$input-padding-x: .875rem;
+$input-placeholder-color: $rbp-slate;
+$input-focus-border-color: $rbp-green;
+$input-focus-box-shadow: 0 0 0 .25rem rgba($rbp-green, .25);
+$form-label-font-weight: 700;
+$form-check-input-border: 2px solid $rbp-navy;
+$form-check-input-checked-bg-color: $rbp-green;
+$form-check-input-checked-border-color: $rbp-green;
+$form-feedback-valid-color: $rbp-green;
+$form-feedback-invalid-color: $rbp-wine;
+$form-feedback-icon-valid-color: $rbp-green;
+$form-feedback-icon-invalid-color: $rbp-wine;
+
+// ---------- Botones: grandes, rectos y con la tipografía de la tienda ----------
+$btn-padding-y: .875rem;      // 14px
+$btn-padding-x: 1.75rem;      // 28px
+$btn-font-size: .9375rem;     // 15px
+$btn-font-weight: 800;
+$btn-padding-y-sm: .6875rem;  // 11px
+$btn-padding-x-sm: 1rem;      // 16px
+$btn-font-size-sm: .875rem;   // 14px
+
+// El botón NO cambia de color al pasar el ratón ni al pulsarlo: se desplaza y cambia
+// su sombra (ver components/_buttons.scss). Por eso se anulan los tonos de Bootstrap.
+$btn-hover-bg-shade-amount: 0%;
+$btn-hover-bg-tint-amount: 0%;
+$btn-hover-border-shade-amount: 0%;
+$btn-hover-border-tint-amount: 0%;
+$btn-active-bg-shade-amount: 0%;
+$btn-active-bg-tint-amount: 0%;
+$btn-active-border-shade-amount: 0%;
+$btn-active-border-tint-amount: 0%;
+
+// Color del texto sobre fondos claros (btn-white, btn-warning, text-bg-light...): azul marino, no negro
+$color-contrast-dark: $rbp-navy;
+
+// ---------- Tarjetas ----------
+$card-border-color: $rbp-navy;
+$card-bg: #fff;
+$card-cap-bg: #efe8cf;   // arena clara, la misma de --color-sand-light
+
+// ---------- Insignias (.badge): pequeñas y en negrita, con el relleno de la etiqueta de la tienda ----------
+$badge-font-weight: 800;
+$badge-padding-y: .25em; // 3px a 12px de letra
+$badge-padding-x: .75em; // 9px a 12px de letra
+
+// ---------- Barra de progreso ----------
+$progress-height: 1.25rem;
+$progress-bg: #fff;
+
+// ---------- Acordeón (preguntas frecuentes) ----------
+$accordion-bg: #fff;
+$accordion-border-color: $rbp-navy;
+$accordion-button-active-bg: #efe8cf;       // arena clara
+$accordion-button-active-color: $rbp-navy;
+$accordion-button-focus-border-color: $rbp-green;
+$accordion-button-focus-box-shadow: 0 0 0 .25rem rgba($rbp-green, .25);
+
+// ---------- Pestañas y tablas (ficha de producto) ----------
+$nav-link-color: $rbp-navy;
+$nav-link-hover-color: $rbp-green;
+$nav-tabs-link-active-color: $rbp-navy;
+$nav-tabs-link-active-bg: #fff;   // el borde inferior de la pestaña activa toma este color
+$nav-tabs-link-hover-border-color: $rbp-sand $rbp-sand $rbp-navy;
+$table-bg: transparent;
+$table-border-color: rgba($rbp-navy, .15);
+
+// ---------- Barra de navegación (menú de secciones) ----------
+$navbar-light-color: $rbp-navy;
+$navbar-light-hover-color: $rbp-green;
+$navbar-light-active-color: $rbp-navy;
+$navbar-light-icon-color: $rbp-navy;
+$navbar-toggler-font-size: .875rem;
+$navbar-toggler-padding-y: .375rem;
+
+// ---------- Menús desplegables ----------
+$dropdown-border-color: $rbp-navy;
+$dropdown-divider-bg: rgba($rbp-navy, .15);
+$dropdown-font-size: .9375rem;
+$dropdown-min-width: 14rem;
+$dropdown-link-color: $rbp-navy;
+$dropdown-link-hover-color: $rbp-navy;
+$dropdown-link-hover-bg: #efe8cf;   // arena clara
+$dropdown-link-active-color: #fff;
+$dropdown-link-active-bg: $rbp-green;
+
+// ---------- Aviso "añadido al carrito" (toast) ----------
+$toast-max-width: 380px;
+$toast-padding-x: 1.25rem;
+$toast-padding-y: .875rem;
+$toast-font-size: 1rem;
+$toast-color: #fff;
+$toast-background-color: $rbp-navy;
+$toast-border-color: $rbp-sand;
+$toast-box-shadow: 4px 4px 0 $rbp-green;
+$toast-spacing: 1rem;   // por defecto usa $container-padding-x, que aquí es mayor
+
+// ---------- Migas de pan ----------
+$breadcrumb-font-size: .875rem;
+$breadcrumb-margin-bottom: 0;
+$breadcrumb-divider-color: $rbp-slate;
+$breadcrumb-active-color: $rbp-navy;
+
+// ---------- Modal (avisos de registro, inicio de sesión y compra) ----------
+$modal-content-bg: #fff;
+$modal-content-border-color: $rbp-navy;
+$modal-content-box-shadow-xs: 4px 4px 0 $rbp-navy;
+$modal-content-box-shadow-sm-up: 8px 8px 0 $rbp-navy;
+$modal-backdrop-bg: $rbp-navy;
+$modal-backdrop-opacity: .65;

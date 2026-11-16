@@ -1,0 +1,26 @@
+/* ---------- Portada (hero) ---------- */
+.hero { overflow: hidden; background: var(--color-sand); border-bottom: var(--border); }
+.hero__inner { display: flex; align-items: center; gap: 56px; padding-block: 72px; }
+.hero__content { flex: 1.1; min-width: 0; }
+.hero__title { margin: 22px 0 20px; font-size: clamp(38px, 5.4vw, 68px); font-weight: 800; line-height: 1.02; letter-spacing: -.025em; }
+.hero__highlight {
+  display: inline-block; padding: 0 12px; border: var(--border); box-shadow: var(--shadow-sm);
+  background: var(--color-green); color: var(--color-white); font-style: normal; transform: rotate(-1.5deg);
+}
+.hero__lead { max-width: 540px; font-size: 19px; color: #1e293b; }
+.hero__cta { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
+.hero__visual { position: relative; flex: .9; min-width: 0; }
+.hero__frame { padding: 18px; border: var(--border); box-shadow: 10px 10px 0 var(--color-navy); background: var(--color-green); transform: rotate(1.5deg); }
+.hero__img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; background: #1f6228; }
+.hero__sticker {
+  position: absolute; left: -26px; bottom: 28px; display: flex; align-items: center; gap: 10px;
+  padding: 12px 16px; border: var(--border); box-shadow: var(--shadow);
+  background: var(--color-white); font-weight: 800; transform: rotate(-3deg);
+}
+.hero__sticker-icon { font-size: 28px; color: var(--color-green); }
+.hero__sticker-note { display: block; font-size: 12px; font-weight: 600; color: var(--color-slate); }
+
+.stats { display: flex; flex-wrap: wrap; gap: 36px; margin-top: 44px; padding-top: 28px; border-top: 2px dashed rgba(15, 23, 42, .35); }
+.stats__value { display: block; font-size: 30px; font-weight: 800; line-height: 1.1; }
+.stats__label { font-size: 14px; font-weight: 600; color: #334155; }
+

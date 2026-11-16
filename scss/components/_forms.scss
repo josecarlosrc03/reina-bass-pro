@@ -1,0 +1,30 @@
+/* ---------- 5.6 Formularios ---------- */
+.form__fieldset { min-width: 0; margin-bottom: 20px; padding: 24px 20px 8px; border: var(--border); }
+.form__legend {
+  padding: 3px 12px; background: var(--color-navy); color: var(--color-white);
+  font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+}
+.form__row { display: flex; flex-wrap: wrap; column-gap: 20px; }
+.form__field { display: flex; flex: 1 1 220px; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.form__label { font-size: 14px; font-weight: 700; }
+.form__optional { font-weight: 500; color: var(--color-slate); }
+.form__group { min-width: 0; margin-bottom: 16px; padding: 0; border: 0; }
+.form__group .form__label { float: left; width: 100%; margin-bottom: 8px; padding: 0; }
+.form__group .form__options { clear: both; margin-bottom: 0; }
+.form__label--required::after { content: " *"; color: var(--color-wine); }
+.form__control {
+  width: 100%; padding: 12px 14px; border: var(--border); border-radius: 0;
+  background: var(--color-paper);
+}
+.form__control::placeholder { color: var(--color-slate); }
+.form__control:focus { outline: 3px solid var(--color-green); outline-offset: 0; background: var(--color-white); }
+.form__control:user-invalid { border-color: var(--color-wine); background: #fdf2f2; }
+.form__control--area { min-height: 140px; resize: vertical; }
+.form__hint { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--color-slate); }
+.form__options { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-bottom: 12px; }
+.form__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.form__status { margin-top: 16px; font-weight: 700; }
+.form__status:empty { display: none; }
+.form__status--ok { color: var(--color-green); }
+.form__status--error { color: var(--color-wine); }
+

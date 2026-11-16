@@ -1,0 +1,18 @@
+/* ---------- 5.3 Valoración, precio y stock ---------- */
+.rating { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: #475569; }
+.rating__stars { display: inline-flex; color: #e0a100; font-size: 15px; }
+.rating__star { fill: currentColor; stroke-width: 1; }
+.rating__star--off { color: #cbd5e1; }
+
+.price { display: flex; align-items: baseline; gap: 8px; font-size: 20px; font-weight: 800; }
+.price__old { color: var(--color-slate); font-size: 16px; font-weight: 500; }
+.price__now { color: var(--color-red); }
+.price__tax { font-size: 14px; font-weight: 600; color: var(--color-slate); }
+
+.stock { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--color-green); }
+.stock::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+.stock--low { color: #b45309; }
+
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.chips__item { padding: 3px 12px; border: var(--border); background: var(--color-white); font-size: 13px; font-weight: 700; }
+

@@ -1,0 +1,28 @@
+/* ---------- 5.4 Tarjeta de producto ----------
+   Es el componente .card de Bootstrap (.card, .card-body, .card-title). El color
+   del borde y del fondo salen del tema (abstracts/_bootstrap-theme.scss).
+   El modificador .card--product reproduce la tarjeta de catálogo de la tienda:
+   el relleno lo pone la propia tarjeta (no .card-body) y se eleva al pasar el
+   ratón. Las tarjetas normales de Bootstrap (.card sin modificador) no se tocan. */
+.card--product {
+  --bs-card-spacer-x: 0;
+  --bs-card-spacer-y: 0;
+  gap: 16px; padding: 16px;
+  transition: transform .15s, box-shadow .15s;
+}
+.card--product:hover { transform: translate(-3px, -3px); box-shadow: var(--shadow); }
+.card[hidden] { display: none; }
+.card--product .card-body { display: flex; flex-direction: column; gap: 8px; }
+.card--product .card-title { margin-bottom: 0; }
+.card__media { display: block; height: 180px; padding: 20px; border: var(--border); background: var(--color-paper); }
+.card__img { width: 100%; height: 100%; object-fit: cover; }
+.card__brand { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-slate); }
+.card__title { font-size: 16px; font-weight: 700; line-height: 1.3; }
+.card__title a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.card__btn { margin-top: auto; }
+
+/* Rejilla de tarjetas (única zona donde se usa CSS Grid) */
+.products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.products--3 { grid-template-columns: repeat(3, 1fr); }
+
+

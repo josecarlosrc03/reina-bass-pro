@@ -1,0 +1,15 @@
+// ---------- Modal de aviso (registro, inicio de sesión, compra...) ----------
+// Se apoya en el modal de Bootstrap (.modal, .modal-dialog, .modal-content...).
+// El color del borde, la sombra y el telón de fondo vienen del tema de Bootstrap
+// (abstracts/_bootstrap-theme.scss). Aquí solo va lo propio de la marca.
+
+.feedback-modal .modal-header { background: var(--color-navy); color: var(--color-white); }
+.feedback-modal .modal-title { font-weight: 800; }
+.feedback-modal .modal-footer { gap: 12px; }
+
+// Cuadro con el icono de confirmación, en el mismo estilo que el resto de iconos de la tienda
+.feedback-modal__icon {
+  display: grid; flex-shrink: 0; place-items: center; width: 56px; height: 56px;
+  border: var(--border); box-shadow: var(--shadow-sm);
+  background: var(--color-green-light); color: var(--color-navy); font-size: 28px;
+}

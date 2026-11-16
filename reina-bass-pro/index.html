@@ -60,23 +60,60 @@
       <button class="search__btn" type="submit" aria-label="Buscar"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
     </form>
     <div class="header__actions">
-      <a class="icon-btn" href="#" aria-label="Carrito de la compra"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg><span class="icon-btn__badge" data-cart-count hidden>0</span></a>
+      <a class="icon-btn" href="pago.html" aria-label="Carrito de la compra"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg><span class="icon-btn__badge" data-cart-count hidden>0</span></a>
       <a class="icon-btn" href="login.html" aria-label="Mi cuenta"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
     </div>
   </div>
 </header>
 
-<!-- ===== Navegación secundaria ===== -->
-<nav class="subnav" aria-label="Secciones de la tienda">
+<!-- ===== Navegación secundaria: navbar de Bootstrap con menús desplegables ===== -->
+<nav class="navbar navbar-expand-md subnav" aria-label="Secciones de la tienda">
   <div class="container subnav__inner">
-    <ul class="subnav__list">
-      <li><a class="subnav__link subnav__link--offer" href="categoria.html?oferta=1">OFERTAS ▼</a></li>
-      <li><a class="subnav__link" href="categoria.html">MARCAS ▼</a></li>
-      <li><a class="subnav__link" href="categoria.html">NOVEDADES ▼</a></li>
-      <li><a class="subnav__link" href="categoria.html">MATERIAL ▼</a></li>
-      <li><a class="subnav__link" href="index.html#contacto">CONTACTO</a></li>
-    </ul>
-    <p class="subnav__hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</p>
+    <button class="navbar-toggler subnav__toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-secciones" aria-controls="menu-secciones" aria-expanded="false" aria-label="Abrir el menú de secciones">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span> Menú
+    </button>
+    <div class="collapse navbar-collapse" id="menu-secciones">
+      <ul class="navbar-nav subnav__list">
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link subnav__link--offer" type="button" data-bs-toggle="dropdown" aria-expanded="false">OFERTAS</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?oferta=1">Todas las ofertas</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=zoom-pro-pack6">Cangrejo Zoom Pro · -15&nbsp;%</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><span class="dropdown-item-text small">Código <strong>BIENVENIDO10</strong>: -10&nbsp;% en tu primer pedido</span></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">MARCAS</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?marca=Abu%20Garcia">Abu Garcia</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Major">Major</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Sikkario">Sikkario</a></li>
+            <li><a class="dropdown-item" href="categoria.html?marca=Zoom">Zoom</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">NOVEDADES</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="novedades.html">Todas las novedades</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="novedad.html?id=abu-elite-80h">Caña Abu García Elite 80 H</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=major-pro-3000">Carrete Major Pro 3000</a></li>
+            <li><a class="dropdown-item" href="novedad.html?id=pack-iniciacion">Pack iniciación Black Bass</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle subnav__link" type="button" data-bs-toggle="dropdown" aria-expanded="false">MATERIAL</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categoria.html?tipo=cana">Cañas</a></li>
+            <li><a class="dropdown-item" href="categoria.html?tipo=carrete">Carretes</a></li>
+            <li><a class="dropdown-item" href="categoria.html?tipo=senuelo">Señuelos</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link subnav__link" href="index.html#contacto">CONTACTO</a></li>
+      </ul>
+      <p class="subnav__hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</p>
+    </div>
   </div>
 </nav>
 
@@ -90,8 +127,8 @@
         <h1 class="hero__title" id="hero-titulo">Equípate para pescar como una <em class="hero__highlight">reina</em></h1>
         <p class="hero__lead">Cañas, carretes, señuelos y cebos para depredadores y ciprínidos. Material probado en el agua y asesoramiento de pescadores que viven por y para el black bass.</p>
         <div class="hero__cta">
-          <a class="btn" href="categoria.html">Ver el catálogo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--light" href="#categorias">Elige tu modalidad</a>
+          <a class="btn btn-dark" href="categoria.html">Ver el catálogo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-white" href="#categorias">Elige tu modalidad</a>
         </div>
         <ul class="stats">
           <li class="stats__item"><strong class="stats__value">+500</strong><span class="stats__label">Productos en catálogo</span></li>
@@ -120,7 +157,7 @@
               <p class="eyebrow eyebrow--light">Novedad</p>
               <h3 class="slider__title">Caña Abu García 75 MH</h3>
               <p class="slider__text">Carbono de alta densidad, acción rápida y funda de transporte incluida. Hecha para los depredadores del agua dulce.</p>
-              <a class="btn btn--light" href="producto.html">Ver la caña <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-white" href="producto.html">Ver la caña <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="slider__media"><div class="slider__crop"><img class="slider__img" src="img/cana-abu-detalle.png" alt="Caña de spinning Abu García 75 MH" width="900" height="900"></div></div>
           </li>
@@ -131,7 +168,7 @@
               <h3 class="slider__title">Cangrejo Zoom</h3>
               <p class="slider__text">El señuelo imitador de cangrejo de río, ahora rebajado. Una trampa de lo más realista para el black bass.</p>
               <p class="price slider__price"><s class="price__old">10€</s> <span class="price__now">8,95€</span></p>
-              <a class="btn btn--light" href="categoria.html?oferta=1">Ver ofertas <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-white" href="categoria.html?oferta=1">Ver ofertas <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="slider__media"><div class="slider__crop"><img class="slider__img" src="img/cangrejo.png" alt="Señuelo cangrejo Zoom" width="2000" height="2000" loading="lazy"></div></div>
           </li>
@@ -141,7 +178,7 @@
               <p class="eyebrow eyebrow--light">Señuelo estrella</p>
               <h3 class="slider__title">Pato Hard Sikkario</h3>
               <p class="slider__text">Swimbait articulado de acabado realista para provocar la picada de los depredadores más grandes.</p>
-              <a class="btn" href="categoria.html">Ver señuelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-dark" href="categoria.html">Ver señuelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="slider__media"><div class="slider__crop"><img class="slider__img" src="img/swimbait.png" alt="Señuelo swimbait Pato Hard Sikkario" width="800" height="800" loading="lazy"></div></div>
           </li>
@@ -151,7 +188,7 @@
               <p class="eyebrow eyebrow--light">Carretes</p>
               <h3 class="slider__title">Carrete Major</h3>
               <p class="slider__text">Recuperación suave y fiable para las jornadas largas de spinning, por solo 120€.</p>
-              <a class="btn" href="categoria.html">Ver carretes <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-dark" href="categoria.html">Ver carretes <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="slider__media"><div class="slider__crop"><img class="slider__img" src="img/carrete.png" alt="Carrete de spinning Major" width="1200" height="1200" loading="lazy"></div></div>
           </li>
@@ -177,7 +214,7 @@
         <h2 class="category__title">Depredadores</h2>
         <p class="category__text">Spinning y casting para black bass, lucio, lucioperca y siluro. Señuelos, cañas con acción rápida y carretes de gran recuperación.</p>
         <ul class="chips"><li class="chips__item">Black bass</li><li class="chips__item">Lucio</li><li class="chips__item">Lucioperca</li><li class="chips__item">Siluro</li></ul>
-        <a class="btn" href="categoria.html">DEPREDADORES</a>
+        <a class="btn btn-dark" href="categoria.html">DEPREDADORES</a>
       </div>
     </article>
     <article class="category">
@@ -189,7 +226,7 @@
         <h2 class="category__title">Ciprínidos</h2>
         <p class="category__text">Todo para carpa, barbo y carpín: boilies, cebos, montajes, cañas de feeder y accesorios para largas jornadas junto al agua.</p>
         <ul class="chips"><li class="chips__item">Carpa</li><li class="chips__item">Barbo</li><li class="chips__item">Carpín</li><li class="chips__item">Tenca</li></ul>
-        <a class="btn" href="categoria.html">CIPRÍNIDOS</a>
+        <a class="btn btn-dark" href="categoria.html">CIPRÍNIDOS</a>
       </div>
     </article>
   </section>
@@ -270,51 +307,51 @@
         <a class="link-arrow" href="categoria.html">Ver todo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </header>
       <div class="products">
-<article class="card">
+<article class="card card--product">
   <a class="card__media" href="producto.html"><img class="card__img" src="img/swimbait.png" alt="Señuelo swimbait Pato Hard Sikkario" loading="lazy"></a>
-  <div class="card__body">
+  <div class="card-body">
     <p class="card__brand">Sikkario</p>
-    <h3 class="card__title"><a href="producto.html">Pato Hard Sikkario</a></h3>
+    <h3 class="card-title card__title"><a href="producto.html">Pato Hard Sikkario</a></h3>
     <p class="rating"><span class="rating__stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg></span> <span class="rating__text">(24)</span></p>
     <p class="price">635€</p>
     <p class="stock stock--low">Últimas unidades</p>
   </div>
-  <button type="button" class="btn btn--sm card__btn" data-add data-name="Pato Hard Sikkario">COMPRAR</button>
+  <button type="button" class="btn btn-dark btn-sm card__btn" data-add data-name="Pato Hard Sikkario">COMPRAR</button>
 </article>
-<article class="card">
-  <span class="badge badge--new">NOVEDAD</span>
+<article class="card card--product">
+  <span class="badge bg-success">NOVEDAD</span>
   <a class="card__media" href="producto.html"><img class="card__img" src="img/cana.png" alt="Caña de spinning Abu García" loading="lazy"></a>
-  <div class="card__body">
+  <div class="card-body">
     <p class="card__brand">Abu Garcia</p>
-    <h3 class="card__title"><a href="producto.html">Caña Abu</a></h3>
+    <h3 class="card-title card__title"><a href="producto.html">Caña Abu</a></h3>
     <p class="rating"><span class="rating__stars" role="img" aria-label="4 de 5 estrellas"><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star rating__star--off" aria-hidden="true"><use href="#i-star"/></svg></span> <span class="rating__text">(58)</span></p>
     <p class="price">90€</p>
     <p class="stock">En stock</p>
   </div>
-  <button type="button" class="btn btn--sm card__btn" data-add data-name="Caña Abu">COMPRAR</button>
+  <button type="button" class="btn btn-dark btn-sm card__btn" data-add data-name="Caña Abu">COMPRAR</button>
 </article>
-<article class="card">
-  <span class="badge">-11%</span>
+<article class="card card--product">
+  <span class="badge bg-danger">-11%</span>
   <a class="card__media" href="producto.html"><img class="card__img" src="img/cangrejo.png" alt="Señuelo cangrejo Zoom" loading="lazy"></a>
-  <div class="card__body">
+  <div class="card-body">
     <p class="card__brand">Zoom</p>
-    <h3 class="card__title"><a href="producto.html">Cangrejo Zoom</a></h3>
+    <h3 class="card-title card__title"><a href="producto.html">Cangrejo Zoom</a></h3>
     <p class="rating"><span class="rating__stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg></span> <span class="rating__text">(112)</span></p>
     <p class="price"><s class="price__old">10€</s> <span class="price__now">8,95€</span></p>
     <p class="stock">En stock</p>
   </div>
-  <button type="button" class="btn btn--sm card__btn" data-add data-name="Cangrejo Zoom">COMPRAR</button>
+  <button type="button" class="btn btn-dark btn-sm card__btn" data-add data-name="Cangrejo Zoom">COMPRAR</button>
 </article>
-<article class="card">
+<article class="card card--product">
   <a class="card__media" href="producto.html"><img class="card__img" src="img/carrete.png" alt="Carrete de spinning Major" loading="lazy"></a>
-  <div class="card__body">
+  <div class="card-body">
     <p class="card__brand">Major</p>
-    <h3 class="card__title"><a href="producto.html">Carrete Major</a></h3>
+    <h3 class="card-title card__title"><a href="producto.html">Carrete Major</a></h3>
     <p class="rating"><span class="rating__stars" role="img" aria-label="4 de 5 estrellas"><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon rating__star rating__star--off" aria-hidden="true"><use href="#i-star"/></svg></span> <span class="rating__text">(41)</span></p>
     <p class="price">120€</p>
     <p class="stock">En stock</p>
   </div>
-  <button type="button" class="btn btn--sm card__btn" data-add data-name="Carrete Major">COMPRAR</button>
+  <button type="button" class="btn btn-dark btn-sm card__btn" data-add data-name="Carrete Major">COMPRAR</button>
 </article>
 </div>
     </div>
@@ -328,7 +365,7 @@
           <p class="eyebrow eyebrow--light">Oferta de temporada</p>
           <h2 class="promo__title" id="promo-titulo">Prepara la temporada de black bass</h2>
           <p class="promo__lead">Ahorra en señuelos, cebos y accesorios seleccionados. Cantidades limitadas hasta fin de existencias.</p>
-          <a class="btn btn--light" href="categoria.html?oferta=1">Ver ofertas <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-white" href="categoria.html?oferta=1">Ver ofertas <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="promo__side">
           <p class="promo__label">Hasta</p>
@@ -492,8 +529,8 @@
           </div>
 
           <div class="form__actions">
-            <button class="btn" type="submit">ENVIAR MENSAJE <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-            <button class="btn btn--light" type="reset">Borrar</button>
+            <button class="btn btn-dark" type="submit">ENVIAR MENSAJE <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn-white" type="reset">Borrar</button>
           </div>
           <p class="form__status" data-status-for="contacto" role="status"></p>
         </form>
@@ -524,41 +561,43 @@
 
 <!-- ===== Pie de página ===== -->
 <footer class="footer" id="pie">
+  <!-- Rejilla de Bootstrap: 1 columna en móvil, 2 desde 600px y 4 desde 1100px -->
   <div class="container footer__inner">
-    <div class="footer__brand">
-      <a class="logo" href="index.html"><span class="logo__mark"><svg class="icon" aria-hidden="true"><use href="#i-fish"/></svg></span><span class="logo__text">REINA BASS PRO</span></a>
-      <p class="footer__about">Tu tienda de pesca deportiva especializada en black bass, depredadores y ciprínidos.</p>
-    </div>
-    <nav class="footer__col" aria-label="Tienda">
-      <h2 class="footer__heading">Tienda</h2>
-      <ul class="footer__list">
-        <li><a href="categoria.html">Depredadores</a></li>
-        <li><a href="categoria.html">Ciprínidos</a></li>
-        <li><a href="categoria.html?oferta=1">Ofertas</a></li>
-        <li><a href="categoria.html">Novedades</a></li>
-      </ul>
-    </nav>
-    <nav class="footer__col" aria-label="Ayuda">
-      <h2 class="footer__heading">Ayuda</h2>
-      <ul class="footer__list">
-        <li><a href="#">Envíos y entregas</a></li>
-        <li><a href="#">Cambios y devoluciones</a></li>
-        <li><a href="#">Preguntas frecuentes</a></li>
-        <li><a href="#">Política de privacidad</a></li>
-      </ul>
-    </nav>
-    <div class="footer__col footer__col--wide">
-      <h2 class="footer__heading">Contacto</h2>
-      <ul class="footer__list footer__list--contact">
-        <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> <a href="tel:+34600000000">+34 600 000 000</a></li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Tu dirección, Tu ciudad</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</li>
-      </ul>
+    <div class="row gx-4 gx-lg-5 gy-4">
+      <div class="col-12 col-sm-6 col-lg-4 footer__brand">
+        <a class="logo" href="index.html"><span class="logo__mark"><svg class="icon" aria-hidden="true"><use href="#i-fish"/></svg></span><span class="logo__text">REINA BASS PRO</span></a>
+        <p class="footer__about">Tu tienda de pesca deportiva especializada en black bass, depredadores y ciprínidos.</p>
+      </div>
+      <nav class="col-12 col-sm-6 col-lg-2 footer__col" aria-label="Tienda">
+        <h2 class="footer__heading">Tienda</h2>
+        <ul class="footer__list">
+          <li><a href="categoria.html">Depredadores</a></li>
+          <li><a href="categoria.html">Ciprínidos</a></li>
+          <li><a href="categoria.html?oferta=1">Ofertas</a></li>
+          <li><a href="novedades.html">Novedades</a></li>
+        </ul>
+      </nav>
+      <nav class="col-12 col-sm-6 col-lg-3 footer__col" aria-label="Ayuda">
+        <h2 class="footer__heading">Ayuda</h2>
+        <ul class="footer__list">
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+        </ul>
+      </nav>
+      <div class="col-12 col-sm-6 col-lg-3 footer__col">
+        <h2 class="footer__heading">Contacto</h2>
+        <ul class="footer__list footer__list--contact">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> <a href="tel:+34600000000">+34 600 000 000</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Tu dirección, Tu ciudad</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb · 10:00–20:00</li>
+        </ul>
+      </div>
     </div>
   </div>
-<div class="footer__bottom">
-    <div class="container footer__bottom-inner">
-      
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner d-flex flex-wrap justify-content-between align-items-center gap-3">
       <!-- INICIO LICENCIA CREATIVE COMMONS -->
       <p class="license" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
         <span class="license__text">
@@ -574,13 +613,22 @@
         </span>
       </p>
       <!-- FIN LICENCIA CREATIVE COMMONS -->
-
-      <ul class="footer__legal"><li><a href="#">Aviso legal</a></li><li><a href="#">Cookies</a></li></ul>
+      <ul class="footer__legal d-flex gap-4"><li><a href="#">Aviso legal</a></li><li><a href="#">Cookies</a></li></ul>
     </div>
   </div>
 </footer>
 
-<div class="toast" data-toast role="status" aria-live="polite"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span></span></div>
+<!-- Aviso "añadido al carrito": componente Toast de Bootstrap (lo muestra script.js) -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast" data-toast role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-body d-flex align-items-center gap-2">
+      <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+      <span class="flex-grow-1" data-toast-text></span>
+      <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="toast" aria-label="Cerrar aviso"></button>
+    </div>
+  </div>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

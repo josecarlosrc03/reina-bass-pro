@@ -1,0 +1,13 @@
+/* ---------- Consejos ---------- */
+.tips { display: flex; gap: 32px; }
+.tip { display: flex; flex: 1; flex-direction: column; min-width: 0; border: var(--border); background: var(--color-white); transition: transform .15s, box-shadow .15s; }
+.tip:hover { transform: translate(-3px, -3px); box-shadow: var(--shadow); }
+.tip__top { display: flex; align-items: flex-end; min-height: 120px; padding: 28px; border-bottom: var(--border); background: var(--color-sand); }
+.tip__top--green { background: var(--color-green-light); }
+.tip__top--tan { background: var(--color-tan); }
+.tip__tag { padding: 3px 10px; border: var(--border); background: var(--color-white); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.tip__body { display: flex; flex: 1; flex-direction: column; gap: 10px; padding: 24px 28px 28px; }
+.tip__title { font-size: 20px; line-height: 1.25; }
+.tip__text { font-size: 15px; color: #475569; }
+.tip__link { width: fit-content; margin-top: auto; font-size: 14px; }
+

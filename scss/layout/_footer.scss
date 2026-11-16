@@ -1,0 +1,19 @@
+/* ---------- Pie de página ----------
+   El reparto de columnas lo hace la rejilla de Bootstrap (.row + .col-*):
+   1 columna en móvil, 2 desde 600px (sm) y 4 desde 1100px (lg).
+   La franja inferior usa utilidades flex de Bootstrap (.d-flex, .flex-wrap,
+   .justify-content-between, .gap-*). Aquí solo va el aspecto de la marca. */
+.footer { border-top: var(--border); background: var(--color-tan); }
+.footer__inner { padding-block: 56px 40px; }
+.footer__about { margin-top: 14px; font-size: 14px; }
+.footer__heading { margin-bottom: 16px; font-size: 14px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.footer__list { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; }
+.footer__list a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.footer__list--contact { gap: 12px; font-weight: 600; }
+.footer__list--contact li { display: flex; align-items: center; gap: 12px; }
+.footer__list--contact .icon { font-size: 20px; }
+.footer__bottom { border-top: var(--border); }
+.footer__bottom-inner { min-height: 72px; padding-block: 12px; font-size: 13px; font-weight: 600; }
+
+
+
