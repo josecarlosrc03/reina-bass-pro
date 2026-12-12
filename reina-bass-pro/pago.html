@@ -225,7 +225,7 @@
                 </div>
                 <div class="col-12">
                   <label class="form-label" for="direccion">Dirección</label>
-                  <input class="form-control" type="text" id="direccion" name="direccion" placeholder="Calle, número, piso y puerta" autocomplete="street-address" minlength="5" required>
+                  <input class="form-control" type="text" id="direccion" name="direccion" placeholder="Calle, número, piso y puerta" autocomplete="address-line1" minlength="5" required>
                   <div class="invalid-feedback">Escribe la dirección completa.</div>
                 </div>
                 <div class="col-md-4">
@@ -357,7 +357,7 @@
 </main>
 
 <!-- Modal de Bootstrap: avisa al usuario de que la compra se ha realizado -->
-<div class="modal fade feedback-modal" id="modal-compra" tabindex="-1" aria-labelledby="modal-compra-titulo" aria-hidden="true">
+<div class="modal fade feedback-modal" id="modal-compra" tabindex="-1" role="dialog" aria-labelledby="modal-compra-titulo" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered">
     <div class="modal-content">
       <div class="modal-header">
@@ -439,10 +439,10 @@
   <div class="footer__bottom">
     <div class="container footer__bottom-inner d-flex flex-wrap justify-content-between align-items-center gap-3">
       <!-- INICIO LICENCIA CREATIVE COMMONS -->
-      <p class="license" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+      <p class="license">
         <span class="license__text">
-          <a class="license__link" property="dct:title" rel="cc:attributionURL" href="#">Reina Bass Pro</a>
-          por <span property="cc:attributionName">José Carlos Reina</span> se distribuye bajo una
+          <a class="license__link" href="#">Reina Bass Pro</a>
+          por <span>José Carlos Reina</span> se distribuye bajo una
           <a class="license__link" href="http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">Licencia CC BY-NC-SA 4.0</a>
         </span>
         <span class="license__icons" aria-hidden="true">

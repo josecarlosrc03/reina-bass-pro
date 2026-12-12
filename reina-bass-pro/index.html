@@ -149,10 +149,10 @@
       <h2 class="sr-only">Novedades y ofertas</h2>
       <div class="slider">
         <!-- Checkbox oculto: al marcarlo (botón "Pausar") se pausa la animación -->
-        <input class="sr-only slider__pause-input" type="checkbox" id="slider-pause" aria-label="Pausar la animación del carrusel">
+        <input class="sr-only slider__pause-input" type="checkbox" id="slider-pause">
 
         <ul class="slider__track">
-          <li class="slider__slide slider__slide--green" role="group" aria-roledescription="diapositiva" aria-label="1 de 4">
+          <li class="slider__slide slider__slide--green" aria-label="1 de 4">
             <div class="slider__content">
               <p class="eyebrow eyebrow--light">Novedad</p>
               <h3 class="slider__title">Caña Abu García 75 MH</h3>
@@ -162,7 +162,7 @@
             <div class="slider__media"><div class="slider__crop"><img class="slider__img" src="img/cana-abu-detalle.png" alt="Caña de spinning Abu García 75 MH" width="900" height="900"></div></div>
           </li>
 
-          <li class="slider__slide slider__slide--navy" role="group" aria-roledescription="diapositiva" aria-label="2 de 4">
+          <li class="slider__slide slider__slide--navy" aria-label="2 de 4">
             <div class="slider__content">
               <p class="eyebrow eyebrow--light">Oferta · -11%</p>
               <h3 class="slider__title">Cangrejo Zoom</h3>
@@ -173,7 +173,7 @@
             <div class="slider__media"><div class="slider__crop"><img class="slider__img" src="img/cangrejo.png" alt="Señuelo cangrejo Zoom" width="2000" height="2000" loading="lazy"></div></div>
           </li>
 
-          <li class="slider__slide slider__slide--tan" role="group" aria-roledescription="diapositiva" aria-label="3 de 4">
+          <li class="slider__slide slider__slide--tan" aria-label="3 de 4">
             <div class="slider__content">
               <p class="eyebrow eyebrow--light">Señuelo estrella</p>
               <h3 class="slider__title">Pato Hard Sikkario</h3>
@@ -183,7 +183,7 @@
             <div class="slider__media"><div class="slider__crop"><img class="slider__img" src="img/swimbait.png" alt="Señuelo swimbait Pato Hard Sikkario" width="800" height="800" loading="lazy"></div></div>
           </li>
 
-          <li class="slider__slide slider__slide--sand" role="group" aria-roledescription="diapositiva" aria-label="4 de 4">
+          <li class="slider__slide slider__slide--sand" aria-label="4 de 4">
             <div class="slider__content">
               <p class="eyebrow eyebrow--light">Carretes</p>
               <h3 class="slider__title">Carrete Major</h3>
@@ -198,7 +198,7 @@
         <ol class="slider__dots" aria-hidden="true">
           <li class="slider__dot"></li><li class="slider__dot"></li><li class="slider__dot"></li><li class="slider__dot"></li>
         </ol>
-        <label class="slider__pause" for="slider-pause"></label>
+        <label class="slider__pause" for="slider-pause"><span class="sr-only">Pausar o reanudar la animación del carrusel</span></label>
       </div>
     </div>
   </section>
@@ -259,7 +259,7 @@
         <div style="flex: 1; min-width: 280px; display: flex; justify-content: center;">
           <!-- Caja del vídeo con max-width: 220px para controlar el tamaño -->
           <div style="border: 2px solid var(--color-navy); box-shadow: 8px 8px 0 var(--color-navy); background: var(--color-paper); padding: 10px; width: 100%; max-width: 220px;">
-            <video width="100%" style="display: block;" controls poster="img/depredadores.png">
+            <video style="display: block; width: 100%;" controls poster="img/depredadores.png">
               <source src="videoplayback.mp4" type="video/mp4">
               Tu navegador no soporta el formato de vídeo.
             </video>
@@ -445,29 +445,29 @@
         <aside class="contact__info" aria-labelledby="contacto-datos">
           <h3 class="contact__heading" id="contacto-datos">Datos de la tienda</h3>
           <address>
-            <dl class="contact__list">
-              <div class="contact__item">
+            <ul class="contact__list">
+              <li class="contact__item">
                 <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-                <div><dt class="contact__term">Teléfono</dt><dd class="contact__data"><a href="tel:+34600000000">+34 600 000 000</a></dd></div>
-              </div>
-              <div class="contact__item">
+                <div><span class="contact__term">Teléfono</span><span class="contact__data"><a href="tel:+34600000000">+34 600 000 000</a></span></div>
+              </li>
+              <li class="contact__item">
                 <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
-                <div><dt class="contact__term">Correo</dt><dd class="contact__data"><a href="mailto:contacto@tudominio.es">contacto@tudominio.es</a></dd></div>
-              </div>
-              <div class="contact__item">
+                <div><span class="contact__term">Correo</span><span class="contact__data"><a href="mailto:contacto@tudominio.es">contacto@tudominio.es</a></span></div>
+              </li>
+              <li class="contact__item">
                 <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
-                <div><dt class="contact__term">Ubicación</dt><dd class="contact__data">Tu dirección, Tu ciudad</dd></div>
-              </div>
-              <div class="contact__item">
+                <div><span class="contact__term">Ubicación</span><span class="contact__data">Tu dirección, Tu ciudad</span></div>
+              </li>
+              <li class="contact__item">
                 <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
-                <div><dt class="contact__term">Horario</dt><dd class="contact__data">Lun–Sáb · 10:00–20:00</dd></div>
-              </div>
-            </dl>
+                <div><span class="contact__term">Horario</span><span class="contact__data">Lun–Sáb · 10:00–20:00</span></div>
+              </li>
+            </ul>
           </address>
           <p class="contact__note">Respondemos en menos de 24 horas laborables.</p>
         </aside>
 
-        <form class="form contact__form" name="contacto" method="post" data-netlify="true" netlify-honeypot="bot-field" data-netlify-form>
+        <form class="form contact__form" name="contacto" method="post" data-netlify="true" data-netlify-honeypot="bot-field" data-netlify-form>
           <input type="hidden" name="form-name" value="contacto">
           <p class="sr-only"><label>No rellenar: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 
@@ -599,10 +599,10 @@
   <div class="footer__bottom">
     <div class="container footer__bottom-inner d-flex flex-wrap justify-content-between align-items-center gap-3">
       <!-- INICIO LICENCIA CREATIVE COMMONS -->
-      <p class="license" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+      <p class="license">
         <span class="license__text">
-          <a class="license__link" property="dct:title" rel="cc:attributionURL" href="#">Reina Bass Pro</a>
-          por <span property="cc:attributionName">José Carlos Reina</span> se distribuye bajo una
+          <a class="license__link" href="#">Reina Bass Pro</a>
+          por <span>José Carlos Reina</span> se distribuye bajo una
           <a class="license__link" href="http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">Licencia CC BY-NC-SA 4.0</a>
         </span>
         <span class="license__icons" aria-hidden="true">
