@@ -39,6 +39,7 @@
 .slider__title { font-size: clamp(28px, 3.6vw, 44px); font-weight: 800; line-height: 1.08; letter-spacing: -.02em; }
 .slider__text { max-width: 460px; font-size: 18px; }
 .slider__price { font-size: 28px; }
+.slider__price .price__now { color: #fca5a5; } /* rojo claro: el rojo normal no tiene contraste sobre el fondo azul oscuro */
 .slider__slide--navy .price__old { color: #94a3b8; }
 
 .slider__media { flex: 0 0 min(360px, 38%); padding: 16px; border: var(--border); box-shadow: var(--shadow); background: var(--color-paper); transform: rotate(1.5deg); }
