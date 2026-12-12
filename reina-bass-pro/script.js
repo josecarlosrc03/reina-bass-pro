@@ -24,11 +24,12 @@
     toastTexto.textContent = msg;
     // Bootstrap se busca al mostrar el aviso (no al cargar), así no importa el orden de los <script>
     if (window.bootstrap) {
-      window.bootstrap.Toast.getOrCreateInstance(toast, { delay: 2400 }).show();
+      // 6 s visible: tiempo suficiente para leerlo (WCAG 2.2.1); también se puede cerrar con su botón
+      window.bootstrap.Toast.getOrCreateInstance(toast, { delay: 6000 }).show();
     } else {
       toast.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2400);
+      toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 6000);
     }
   }
 

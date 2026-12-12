@@ -47,7 +47,8 @@
   from { transform: translateY(0) rotate(-3deg); }
   to   { transform: translateY(-10px) rotate(-3deg); }
 }
-.hero__sticker { animation: float 3.5s ease-in-out infinite alternate; }
+/* WCAG 2.2.2: todo lo que se mueve solo se para antes de 5 segundos */
+.hero__sticker { animation: float 3.5s ease-in-out 1 alternate; }
 
 /* --- Logo: el pez "coletea" al pasar el ratón --- */
 @keyframes wiggle {
@@ -70,13 +71,13 @@
   0%, 100% { transform: scale(1); }
   50%      { transform: scale(1.06); }
 }
-.promo__value { transform-origin: left center; animation: pulse 2.4s ease-in-out infinite; }
+.promo__value { transform-origin: left center; animation: pulse 2.4s ease-in-out 2; }
 
 /* --- "Últimas unidades": el punto de stock parpadea --- */
 @keyframes blink {
   50% { opacity: .25; }
 }
-.stock--low::before { animation: blink 1.2s ease-in-out infinite; }
+.stock--low::before { animation: blink 1.2s ease-in-out 4; }
 
 /* --- Aparición al hacer scroll (scroll-driven animations).
        Solo en navegadores que lo soportan; en el resto el contenido se ve normal.
