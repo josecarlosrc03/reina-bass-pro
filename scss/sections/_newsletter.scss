@@ -7,6 +7,8 @@
 .newsletter__action { flex: 1 1 280px; min-width: 0; }
 .newsletter__form { display: flex; border: 2px solid var(--color-sand); background: var(--color-white); }
 .newsletter__input { flex: 1; min-width: 0; padding: 16px; border: 0; background: transparent; outline: none; color: var(--color-navy); }
+/* WCAG 2.4.7: foco visible en toda la caja del formulario (el fondo es verde, por eso el borde es blanco) */
+.newsletter__form:has(.newsletter__input:focus-visible) { outline: 3px solid var(--color-white); outline-offset: 3px; }
 .newsletter__btn { padding: 0 28px; border: 0; border-left: 2px solid var(--color-sand); background: var(--color-green); color: var(--color-white); font-weight: 800; cursor: pointer; }
 .newsletter__btn:hover { background: var(--color-sand); color: var(--color-navy); }
 .newsletter .form__status--ok { color: var(--color-green-light); }

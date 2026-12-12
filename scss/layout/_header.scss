@@ -13,6 +13,8 @@
 .search { display: flex; flex: 1; max-width: 500px; height: 48px; border: var(--border); background: var(--color-paper); }
 .search__input { flex: 1; min-width: 0; padding: 0 16px; border: 0; background: transparent; outline: none; }
 .search__input::placeholder { color: var(--color-slate); }
+/* WCAG 2.4.7: el campo no tiene borde propio, así que el foco se marca en toda la caja de búsqueda */
+.search:has(.search__input:focus-visible) { outline: 3px solid var(--color-green); outline-offset: 2px; }
 .search__btn { display: grid; place-items: center; width: 52px; border: 0; border-left: var(--border); background: var(--color-navy); color: var(--color-white); font-size: 20px; cursor: pointer; }
 .search__btn:hover { background: var(--color-green); }
 

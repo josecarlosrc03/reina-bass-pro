@@ -19,6 +19,10 @@
 .subnav__link.show,
 .subnav__link.active { border-bottom-color: var(--color-green); }
 .subnav .navbar-nav .subnav__link--offer { color: var(--color-wine); }
+/* WCAG 2.4.7: Bootstrap solo pone una sombra verde muy clara; aquí el foco se ve igual que en el resto de la web */
+.subnav .navbar-nav .subnav__link:focus-visible,
+.subnav .subnav__toggler:focus-visible,
+.subnav .dropdown-item:focus-visible { outline: 3px solid var(--color-green); outline-offset: 2px; box-shadow: none; }
 
 /* Botón "Menú" (solo en pantallas estrechas) */
 .subnav__toggler {
