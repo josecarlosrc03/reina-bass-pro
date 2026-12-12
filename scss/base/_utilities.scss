@@ -4,7 +4,14 @@
 .sr-only {
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap;
+  /* Colores fijos: el texto está oculto, pero así ninguna herramienta lo marca por contraste */
+  color: #0f172a; background: #ffffff;
 }
+
+/* Descripción del vídeo y transcripción del audio */
+.media-note { margin: 8px 0 0; font-size: 14px; color: #475569; }
+.media-note summary { cursor: pointer; font-weight: 700; color: var(--color-navy); }
+.media-note p { margin: 8px 0 0; }
 
 .skip-link {
   position: absolute; left: 16px; top: -100px; z-index: 200;

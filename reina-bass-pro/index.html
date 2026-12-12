@@ -149,7 +149,7 @@
       <h2 class="sr-only">Novedades y ofertas</h2>
       <div class="slider">
         <!-- Checkbox oculto: al marcarlo (botón "Pausar") se pausa la animación -->
-        <input class="sr-only slider__pause-input" type="checkbox" id="slider-pause">
+        <input class="sr-only slider__pause-input" type="checkbox" id="slider-pause" aria-label="Pausar o reanudar la animación del carrusel">
 
         <ul class="slider__track">
           <li class="slider__slide slider__slide--green" aria-label="1 de 4">
@@ -259,10 +259,12 @@
         <div style="flex: 1; min-width: 280px; display: flex; justify-content: center;">
           <!-- Caja del vídeo con max-width: 220px para controlar el tamaño -->
           <div style="border: 2px solid var(--color-navy); box-shadow: 8px 8px 0 var(--color-navy); background: var(--color-paper); padding: 10px; width: 100%; max-width: 220px;">
-            <video style="display: block; width: 100%;" controls poster="img/depredadores.png">
+            <video style="display: block; width: 100%;" controls poster="img/depredadores.png" aria-describedby="video-desc">
               <source src="videoplayback.mp4" type="video/mp4">
+              <track kind="captions" src="video-senuelo.vtt" srclang="es" label="Español" default>
               Tu navegador no soporta el formato de vídeo.
             </video>
+            <p id="video-desc" class="media-note">Vídeo sin sonido (8&nbsp;s): un señuelo chatterbait con faldilla verde nada bajo el agua y su pala vibra al avanzar.</p>
           </div>
         </div>
 
@@ -288,6 +290,10 @@
               <source src="Surfcasting_Los_Cu_aos_mp3.mp3" type="audio/mpeg">
               Tu navegador no soporta el audio.
             </audio>
+            <details class="media-note">
+              <summary>Leer la transcripción del audio</summary>
+              <p>«Si te duele al lanzar, mira este vídeo. Esto suele pasar porque no apretamos el freno al lanzar. Eso es un grave error porque, como podéis ver, a mí me ha pasado mucho. Y esto, aparte de hacer daño, también perjudica al lance. Y esto puede afectar de varias maneras: perdemos el control sobre el lance, se puede desviar y, sobre todo, perdemos metros. ¿Esto os ha pasado a vosotros también?»</p>
+            </details>
           </div>
         </div>
 
@@ -408,7 +414,7 @@
           <div class="tip__body">
             <h3 class="tip__title">Cómo elegir tu primera caña de spinning</h3>
             <p class="tip__text">Longitud, potencia y acción: qué significan los números y cuál te conviene según el señuelo.</p>
-            <a class="link-arrow tip__link" href="producto.html">Leer más <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link-arrow tip__link" href="producto.html">Leer más<span class="sr-only">: Cómo elegir tu primera caña de spinning</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
         <article class="tip">
@@ -416,7 +422,7 @@
           <div class="tip__body">
             <h3 class="tip__title">Swimbaits y crawfish: cuándo usar cada uno</h3>
             <p class="tip__text">Aprende a leer la temperatura del agua y la actividad del pez para acertar con el señuelo.</p>
-            <a class="link-arrow tip__link" href="categoria.html">Leer más <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link-arrow tip__link" href="categoria.html">Leer más<span class="sr-only">: Swimbaits y crawfish: cuándo usar cada uno</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
         <article class="tip">
@@ -424,7 +430,7 @@
           <div class="tip__body">
             <h3 class="tip__title">Cebado para carpa y barbo en río</h3>
             <p class="tip__text">Mezclas, cantidades y puntos de cebado para mantener a los peces comiendo toda la jornada.</p>
-            <a class="link-arrow tip__link" href="categoria.html">Leer más <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link-arrow tip__link" href="categoria.html">Leer más<span class="sr-only">: Cebado para carpa y barbo en río</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
       </div>
@@ -469,7 +475,7 @@
 
         <form class="form contact__form" name="contacto" method="post" data-netlify="true" data-netlify-honeypot="bot-field" data-netlify-form>
           <input type="hidden" name="form-name" value="contacto">
-          <p class="sr-only"><label>No rellenar: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <p class="sr-only"><label for="bot-field">No rellenar: <input id="bot-field" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 
           <fieldset class="form__fieldset">
             <legend class="form__legend">Tus datos</legend>
@@ -511,9 +517,9 @@
             <fieldset class="form__group">
               <legend class="form__label">Modalidad que practicas</legend>
               <div class="form__options">
-                <label class="choice"><input class="choice__input choice__input--radio" type="radio" name="modalidad" value="depredadores" checked> Depredadores</label>
-                <label class="choice"><input class="choice__input choice__input--radio" type="radio" name="modalidad" value="ciprinidos"> Ciprínidos</label>
-                <label class="choice"><input class="choice__input choice__input--radio" type="radio" name="modalidad" value="ambas"> Ambas</label>
+                <label for="modalidad-depredadores" class="choice"><input id="modalidad-depredadores" class="choice__input choice__input--radio" type="radio" name="modalidad" value="depredadores" checked> Depredadores</label>
+                <label for="modalidad-ciprinidos" class="choice"><input id="modalidad-ciprinidos" class="choice__input choice__input--radio" type="radio" name="modalidad" value="ciprinidos"> Ciprínidos</label>
+                <label for="modalidad-ambas" class="choice"><input id="modalidad-ambas" class="choice__input choice__input--radio" type="radio" name="modalidad" value="ambas"> Ambas</label>
               </div>
             </fieldset>
             <div class="form__field">
@@ -524,8 +530,8 @@
           </fieldset>
 
           <div class="form__options">
-            <label class="choice"><input class="choice__input" type="checkbox" name="privacidad" value="aceptada" required> <span>Acepto la <a class="choice__link" href="#">política de privacidad</a> *</span></label>
-            <label class="choice"><input class="choice__input" type="checkbox" name="suscripcion" value="si"> Quiero recibir ofertas y novedades</label>
+            <label for="privacidad-aceptada" class="choice"><input id="privacidad-aceptada" class="choice__input" type="checkbox" name="privacidad" value="aceptada" required> <span>Acepto la <a class="choice__link" href="#">política de privacidad</a> *</span></label>
+            <label for="suscripcion-si" class="choice"><input id="suscripcion-si" class="choice__input" type="checkbox" name="suscripcion" value="si"> Quiero recibir ofertas y novedades</label>
           </div>
 
           <div class="form__actions">
@@ -601,7 +607,7 @@
       <!-- INICIO LICENCIA CREATIVE COMMONS -->
       <p class="license">
         <span class="license__text">
-          <a class="license__link" href="#">Reina Bass Pro</a>
+          <a class="license__link" href="index.html">Reina Bass Pro</a>
           por <span>José Carlos Reina</span> se distribuye bajo una
           <a class="license__link" href="http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">Licencia CC BY-NC-SA 4.0</a>
         </span>
